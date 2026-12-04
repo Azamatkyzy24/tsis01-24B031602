@@ -16,8 +16,9 @@ Nothing was bought: no paid hosting, domain or AI subscription was purchased for
 
 ## Release tag
 
-`v1.0` on the final commit (`git tag v1.0 && git push origin v1.0`). The full 40-character SHA is
-recorded in `submission/04_Demo.txt` and in the submission form (`git rev-parse v1.0`).
+`v1.0` on the final commit (`git tag v1.0 && git push origin v1.0`). The full 40-character SHA of `v1.0`
+(`git rev-parse v1.0`) is entered in the submission form. A file cannot contain the SHA of the commit it is
+part of, so `submission/04_Demo.txt` names the tag.
 
 ## Launch date
 

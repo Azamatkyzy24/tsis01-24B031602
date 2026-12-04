@@ -1,5 +1,5 @@
 URL: https://24b031602.freedev.app/
-Commit: v1.0 (TODO_FULL_SHA - run: git rev-parse v1.0)
+Commit: v1.0
 Test credentials: not required (the site has no login)
 Known limitations:
 - Kazakh and Russian need JavaScript; without JavaScript the page is shown in English and the contact form is hidden (the e-mail link stays).
