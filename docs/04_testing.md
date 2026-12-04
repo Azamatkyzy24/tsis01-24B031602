@@ -63,6 +63,7 @@ the build environment. Other browsers are covered by manual testing.
 | T-31 | **Classmate A.** | Deployed site on **iPhone 15, Safari**: languages, menu, empty form, project link (3 screenshots from her phone) | PASS, no defects reported |
 | T-32 | Me | Deployed site on my own phone: HTTPS, KK/RU/EN, menu | PASS |
 | T-33 | Me | Deployed `/abc` shows the site's own 404 page | PASS |
+| T-35 | Me | Deployed site **after the redesign** on laptop (Chrome, dark mode, EN): pastel design, photo, titles | PASS |
 
 The test with another person (T-31) was short and informal: Classmate A. reported the result to me and
 confirmed it in writing ("все работает", screenshot with her name blurred). It also covers Safari/WebKit, which could not be automated.

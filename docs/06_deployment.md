@@ -55,6 +55,7 @@ part of, so `submission/04_Demo.txt` names the tag.
 | My own phone: HTTPS, KK/RU/EN, menu | PASS | T-32 |
 | Unknown URL `/abc` shows the site's own 404 page (`.htaccess` `ErrorDocument` works) | PASS | T-33 |
 | "Source code" link opens the public GitHub repository | PASS | T-29 follow-up |
+| After the redesign: pastel design, profile photo and new texts live (laptop, Chrome, dark mode) | PASS | T-35 |
 
 ## Redeploy after the redesign
 
@@ -70,6 +71,11 @@ Redeploy steps used for every later change (redesign, Kazakh titles, profile pho
 2. Zip the contents of `src/` (now: `index.html`, `404.html`, `favicon.svg`, `.htaccess`, `css/`, `js/`, `fonts/`, `img/`).
 3. File Manager → `htdocs` → **Upload & Unzip**, allow overwrite.
 4. Open the site with Ctrl+F5 and check the change.
+
+The last redeploy (privacy sentence about the photo) hit two File Manager errors: **Upload & Unzip** answered
+"Invalid response from server", and a normal upload then failed with "Authentication…" because the File Manager
+session had expired. I reopened the File Manager from the InfinityFree dashboard and uploaded the three changed
+files (`index.html`, `404.html`, `js/i18n.js`) one by one. Result checked in T-35.
 
 ## Hosting limitations
 
