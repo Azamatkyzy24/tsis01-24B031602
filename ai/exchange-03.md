@@ -41,6 +41,23 @@ It re-ran the checks (23 passed, 0 failed), republished the preview and replied:
 >
 > Эти исправления — хорошее доказательство для отчёта: требование T5 говорит, что переводы должен проверить сам студент. Это записано как отдельный AI-обмен (этап debugging): 5 дефектов перевода, которые нашла ты и исправил ИИ. Если найдёшь ещё что-то в казахской или русской версии, присылай так же.
 
+
+## Follow-up prompt (same review, 2026-12-04 11:15)
+
+Attachment: screenshot of the Kazakh heading "Сәлем, мен — Айдана".
+
+```text
+Айдана емес Айданамын деп тұру керек
+```
+
+Response: the assistant changed `intro.hello` (kk) to «Сәлем, мен» and `intro.firstName` (kk) to
+«Айданамын», so the heading now reads «Сәлем, мен Айданамын». The dash was removed because Kazakh uses the
+personal ending (-мын) instead. Russian and English were not changed. The checks still passed (23/23) and the preview was republished.
+It replied in Kazakh: «Түзетілді: енді тақырып «Сәлем, мен Айданамын» болып тұр (сызықшасыз). Превью жаңартылды.»
+
+Problem found: the AI copied the English sentence structure ("Hi, I'm Aidana") word for word into Kazakh. That is
+grammatical in Russian but unnatural in Kazakh. This is a bias in generated text towards the English pattern.
+
 ## Output used
 
 All five corrections (commit after this file, "fix: translation defects found in native-speaker review").
