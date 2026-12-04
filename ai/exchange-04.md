@@ -44,8 +44,6 @@ and a `.flash` style with a reduced-motion variant to `src/css/style.css`. It ad
   only appeared in one state, which is why the automated checks (T-19 checks that anchors exist) missed it.
 - "Source code" 404 is not a code defect. The repository did not exist yet. It must be created public with
   the exact name before release, and test T-19 on the hosted site plus a manual click will confirm it.
-- The first version of the fix put focus on the section but sections have no visible focus style; a
-  `box-shadow` highlight was added instead of an outline so the rounded card corners are kept.
 
 ## Changes made
 

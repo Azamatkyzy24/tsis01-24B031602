@@ -39,7 +39,7 @@ It re-ran the checks (23 passed, 0 failed), republished the preview and replied:
 > 4. **Оценки:** теперь «Бағалар жарияланбаған».
 > 5. **Корейский:** теперь «Корея Республикасы Елшілігінің Корей білім беру орталығында корей тілін оқимын, қазір 3-деңгейдемін.» Русский вариант («при Посольстве») остался без изменений, там это обычная формулировка.
 >
-> Эти исправления — хорошее доказательство для отчёта: требование T5 говорит, что переводы должен проверить сам студент. Это записано как отдельный AI-обмен (этап debugging) [later filed as stage: testing — manual translation test]: 5 дефектов перевода, которые нашла ты и исправил ИИ. Если найдёшь ещё что-то в казахской или русской версии, присылай так же.
+> Эти исправления — хорошее доказательство для отчёта: требование T5 говорит, что переводы должен проверить сам студент. Это записано как отдельный AI-обмен (этап debugging): 5 дефектов перевода, которые нашла ты и исправил ИИ. Если найдёшь ещё что-то в казахской или русской версии, присылай так же.
 
 
 ## Follow-up prompt (same review, 2026-12-04 11:15)
@@ -57,6 +57,11 @@ It replied in Kazakh: «Түзетілді: енді тақырып «Сәлем
 
 Problem found: the AI copied the English sentence structure ("Hi, I'm Aidana") word for word into Kazakh. That is
 grammatical in Russian but unnatural in Kazakh. This is a bias in generated text towards the English pattern.
+
+## Note on the stage
+
+The reply calls this a debugging exchange. It was later filed as **testing**, because it records Aidana's
+manual test of the translations; exchange 04 is the debugging exchange.
 
 ## Output used
 
