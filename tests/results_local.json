@@ -69,7 +69,7 @@
     {
       "test_id": "T-12",
       "result": "PASS",
-      "actual": "after reload lang=ru; with ?lang=kk lang=kk",
+      "actual": "after click RU + reload lang=ru; with ?lang=kk lang=kk; next visit without ?lang lang=ru (link did not overwrite the choice)",
       "evidence": "",
       "base": "http://localhost:8765"
     },
@@ -104,7 +104,7 @@
     {
       "test_id": "T-17",
       "result": "FAIL",
-      "actual": "103 keys; missing per language: none; empty/TODO values: 30; TODO in HTML: True; keys used but not defined: none",
+      "actual": "104 keys; missing per language: none; empty/TODO values: 30; TODO in HTML: True; keys used but not defined: none",
       "evidence": "",
       "base": "http://localhost:8765"
     },
@@ -125,7 +125,7 @@
     {
       "test_id": "T-20",
       "result": "PASS",
-      "actual": "total size 58 KB in 4 files; load event after 36 ms",
+      "actual": "total size 58 KB in 4 files; load event after 29 ms",
       "evidence": "",
       "base": "http://localhost:8765"
     },
@@ -153,8 +153,15 @@
     {
       "test_id": "T-24",
       "result": "PASS",
-      "actual": "without JavaScript: English content visible=True; hidden sections=0",
+      "actual": "without JavaScript: English content visible=True; hidden sections=0; form shown=False (must be hidden); e-mail link shown=True",
       "evidence": "docs/evidence/tests/local_t24_nojs.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-25",
+      "result": "PASS",
+      "actual": "elements whose HTML fallback differs from I18N.en: none",
+      "evidence": "",
       "base": "http://localhost:8765"
     }
   ]
