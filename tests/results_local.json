@@ -83,7 +83,7 @@
     {
       "test_id": "T-14",
       "result": "PASS",
-      "actual": "<img> count=0, without alt=0; role=img without label=0",
+      "actual": "<img> count=1, without alt=0; role=img without label=0",
       "evidence": "",
       "base": "http://localhost:8765"
     },
@@ -125,7 +125,7 @@
     {
       "test_id": "T-20",
       "result": "PASS",
-      "actual": "total size 164 KB in 6 files; load event after 75 ms",
+      "actual": "total size 210 KB in 7 files; load event after 101 ms",
       "evidence": "",
       "base": "http://localhost:8765"
     },

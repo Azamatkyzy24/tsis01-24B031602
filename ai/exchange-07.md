@@ -40,6 +40,25 @@ the presentation. Its reply:
 >
 > The report and presentation are rebuilt in the new colours.
 
+## Follow-up prompt (2026-12-04 16:51)
+
+Attachments: a selfie of Aidana and a screenshot of the "AA" avatar in dark mode.
+
+```text
+осы фотомды қойсақ қалай профильге  или болмай ма
+```
+
+Response: the assistant answered that a profile photo is allowed because it is her own choice and the photo
+shows only her face. Before adding it, it checked the file for metadata (none) and re-saved it as a new 480 × 480
+JPEG (46 KB), cropped square, so no GPS or camera data can leak. It replaced the initials avatar with
+`<img src="img/aidana.jpg" alt="…">` inside the same blob frame with sparkles, added the alt text in kk/ru/en
+(«Айдана Азаматқызының фотосуреті», «Фотография Айданы Азаматкызы», "Photo of Aidana Azamatkyzy"), and bumped the
+version to `?v=20261204e`. It updated the privacy classification (photo: Public, with reasons), LICENSES.md and the
+design doc, and re-ran the checks: 24 passed, T-14 now checks a real image with alt text, and the page weighs 210 KB.
+
+Problem found: the privacy classification had said "Photographs of Aidana: omitted". That was changed on purpose
+and recorded, rather than left out of date.
+
 ## Output used
 
 All of it: new `style.css`, `src/fonts/`, `favicon.svg`, wider accessibility check (T-15 at 375 px), docs.

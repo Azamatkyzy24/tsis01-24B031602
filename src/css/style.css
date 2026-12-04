@@ -227,6 +227,10 @@ main:focus { outline: none; }
   box-shadow: var(--shadow);
   animation: float 6s ease-in-out infinite;
 }
+.avatar img {               /* Aidana's photo, cut to the same blob shape */
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  border-radius: inherit;
+}
 .avatar::before, .avatar::after {        /* little sparkles */
   position: absolute; font-family: var(--font); line-height: 1; color: var(--accent-2);
 }

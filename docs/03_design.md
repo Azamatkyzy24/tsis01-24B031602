@@ -37,6 +37,7 @@ src/
   js/i18n.js      texts: one entry per key with kk / ru / en side by side
   js/app.js       language switcher, mobile menu, contact form, reveal animation
   favicon.svg     own initials icon
+  img/aidana.jpg  profile photo (480 × 480, no metadata)
   fonts/          Nunito and Caveat (woff2, SIL OFL 1.1) + licence texts
 tools/
   sync_fallback.py  checks translations, copies English into the HTML fallback

@@ -90,9 +90,9 @@ window.TEXTS = {
     en: "Aidana Azamatkyzy"
   },
   "intro.avatarAlt": {
-    kk: "AA бас әріптері бар аватар",
-    ru: "Аватар с инициалами AA",
-    en: "Avatar with the initials AA"
+    kk: "Айдана Азаматқызының фотосуреті",
+    ru: "Фотография Айданы Азаматкызы",
+    en: "Photo of Aidana Azamatkyzy"
   },
   "intro.eyebrow": {
     kk: "ҚБТУ · Ақпараттық жүйелер · Алматы",
