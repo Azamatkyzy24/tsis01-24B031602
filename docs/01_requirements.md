@@ -67,8 +67,11 @@ a client-side contact form and launch on InfinityFree over HTTPS.
 | 9 | Projects with safe public links | FR-06, US-04 | 2 |
 | 10 | Deployment to InfinityFree and hosted tests | T8 | 2 |
 
-**Iteration 1** (4 Dec 2026): items 1–4, a working local version.
-**Iteration 2** (5–6 Dec 2026): items 5–10, quality, security and launch.
+**Iteration 1** (4 Dec 2026, morning): items 1–4, a working local version.
+**Iteration 2** (4 Dec 2026, from midday): items 5–10, quality, security and launch.
+
+The plan allowed iteration 2 to run until the deadline (6 Dec); in practice both iterations were
+completed on 4 December, as the commit dates show.
 
 ### What changed between iterations
 

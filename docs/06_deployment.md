@@ -39,7 +39,7 @@ part of, so `submission/04_Demo.txt` names the tag.
 
 | Screenshot | File |
 | --- | --- |
-| Uploaded files in `htdocs` (File Manager) | `docs/evidence/manual/deploy_htdocs_files.png` |
+| Uploaded files in `htdocs` (File Manager), taken right after upload and **before** the placeholder files were deleted in step 4 | `docs/evidence/manual/deploy_htdocs_files.png` |
 | Live site, Kazakh, desktop | `docs/evidence/manual/m04_hosted_kk_desktop.png` |
 | Live site on iPhone: English, Russian, project link | `docs/evidence/manual/t32_phone_*.png` |
 
