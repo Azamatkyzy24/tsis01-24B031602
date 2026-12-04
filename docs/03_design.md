@@ -8,11 +8,11 @@ PNG renders for the report are in `diagrams/rendered/` (made with `mmdc`).
 | Artefact | Source |
 | --- | --- |
 | Sitemap | [`diagrams/sitemap.mmd`](diagrams/sitemap.mmd) |
-| Desktop wireframe (≥ 900 px) | [`diagrams/wireframe_desktop.svg`](diagrams/wireframe_desktop.svg) |
+| Desktop wireframe (≥ 1100 px) | [`diagrams/wireframe_desktop.svg`](diagrams/wireframe_desktop.svg) |
 | Mobile wireframe (375 px) | [`diagrams/wireframe_mobile.svg`](diagrams/wireframe_mobile.svg) |
 
 The site is one main page (`index.html`) with eight anchored sections and a `404.html`
-page. On desktop, the sections sit in a two-column grid under a full-width intro. On mobile,
+page. On wide screens, the sections sit in a two-column grid under a full-width intro. On mobile,
 everything stacks in one column and the navigation moves into a menu button. The language
 buttons stay outside the menu so they are always one tap away.
 
@@ -48,7 +48,7 @@ use `data-i18n-attr="attr:key"` (for example `aria-label` or `placeholder`).
 - A sticky header holds the name, the section links and the KK / RU / EN buttons.
 - Section links are in-page anchors (`#education`, `#projects`, ...), so the browser's back
   button and shared links work.
-- Below 900 px, the links move into a panel opened by `data-testid="menu"`. The button has
+- Below 1100 px, the links move into a panel opened by `data-testid="menu"`. The button has
   `aria-expanded`. Choosing a link or pressing `Esc` closes the panel.
 - A skip link ("Skip to content") is the first focusable element.
 

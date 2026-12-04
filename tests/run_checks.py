@@ -167,14 +167,17 @@ def run():
             oks.append("localStorage" in txt and "cookie" in txt.lower())
         record("T-11", all(oks), f"privacy mentions cookies and localStorage in kk/ru/en: {oks}")
 
-        # T-12 / AC-10: language remembered after reload; ?lang= overrides
+        # T-12 / AC-10: clicked language remembered after reload; ?lang= applies but is not saved (review R-04)
         page.click('[data-testid="lang-ru"]')
         page.goto(BASE + "/", wait_until="networkidle")
         after_reload = page.evaluate("document.documentElement.lang")
         page.goto(BASE + "/?lang=kk", wait_until="networkidle")
         from_url = page.evaluate("document.documentElement.lang")
-        record("T-12", after_reload == "ru" and from_url == "kk",
-               f"after reload lang={after_reload}; with ?lang=kk lang={from_url}")
+        page.goto(BASE + "/", wait_until="networkidle")
+        still_saved = page.evaluate("document.documentElement.lang")
+        record("T-12", after_reload == "ru" and from_url == "kk" and still_saved == "ru",
+               f"after click RU + reload lang={after_reload}; with ?lang=kk lang={from_url}; "
+               f"next visit without ?lang lang={still_saved} (link did not overwrite the choice)")
 
         # T-13 / AC-11: keyboard — first Tab focuses the skip link, focus outline visible
         page.goto(BASE + "/?lang=en", wait_until="networkidle")
@@ -311,14 +314,23 @@ def run():
         # T-23: no JavaScript errors during all of the above
         record("T-23", not errors_before_404, f"console errors on real pages (the deliberate 404 request is excluded): {errors_before_404 or 'none'}")
 
-        # T-24: graceful failure — page readable with JavaScript disabled
+        # T-24: graceful failure — page readable with JavaScript disabled, form hidden (review R-01)
         nojs = browser.new_context(java_script_enabled=False, viewport={"width": 1280, "height": 800})
         np_ = nojs.new_page()
         np_.goto(BASE + "/", wait_until="load")
         txt = np_.inner_text("main")
-        hidden = np_.evaluate("[...document.querySelectorAll('[data-section]')].filter(s => getComputedStyle(s).opacity === '0').length")
-        record("T-24", "Education" in txt and hidden == 0,
-               f"without JavaScript: English content visible={'Education' in txt}; hidden sections={hidden}", shot(np_, "t24_nojs"))
+        hidden = np_.evaluate("[...document.querySelectorAll('[data-section]')].filter(s => getComputedStyle(s).opacity === '0' || getComputedStyle(s).visibility === 'hidden').length")
+        form_shown = np_.is_visible("#contact-form")
+        email_shown = np_.is_visible("#email-link")
+        record("T-24", "Education" in txt and hidden == 0 and not form_shown and email_shown,
+               f"without JavaScript: English content visible={'Education' in txt}; hidden sections={hidden}; "
+               f"form shown={form_shown} (must be hidden); e-mail link shown={email_shown}", shot(np_, "t24_nojs"))
+
+        # T-25: English fallback in HTML equals the en dictionary (review R-03)
+        en = d["en"]
+        drift = np_.evaluate("""(en) => [...document.querySelectorAll('[data-i18n]')]
+            .filter(e => e.textContent !== en[e.dataset.i18n]).map(e => e.dataset.i18n)""", en)
+        record("T-25", not drift, f"elements whose HTML fallback differs from I18N.en: {drift or 'none'}")
         nojs.close()
 
         browser.close()

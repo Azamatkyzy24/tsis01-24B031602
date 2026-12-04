@@ -39,7 +39,7 @@ There is no build step. Do not add one.
 - **Safety**: insert texts with `textContent` / `setAttribute`, never `innerHTML`. No inline `on*=` handlers, no inline `<script>`.
 - **Grader markers** must not be renamed: `data-testid="lang-kk|lang-ru|lang-en|menu"` and
   `data-section="intro|education|subjects|activities|projects|plans|contact|privacy"`.
-- **CSS**: colours, radius and spacing only through the custom properties in `:root`; mobile breakpoint 899 px, small phones 560 px.
+- **CSS**: colours, radius and spacing only through the custom properties in `:root`; menu breakpoint 1099 px, small phones 560 px.
 - **Accessibility**: semantic landmarks, headings in order, touch targets ≥ 44 px, visible `:focus-visible`, respect `prefers-reduced-motion`.
 - **Links**: only `https://`; external links get `target="_blank" rel="noopener noreferrer"` and a translated "opens in a new tab" hint.
 - **Privacy**: never add a phone number, address, grades, student documents, private photos or names of other people without written permission.

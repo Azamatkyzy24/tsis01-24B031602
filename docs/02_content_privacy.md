@@ -32,7 +32,7 @@ See [LICENSES.md](../LICENSES.md).
 | Previous high school name and city | Public | Required by the brief; no class or graduation details |
 | Completed subjects (names only) | Public | Required; **grades omitted** |
 | GPA and grades | Omitted | Brief forbids grades |
-| Student ID | Omitted from the site | Private identifier; it appears only in the repository name, as the course requires |
+| Student ID | Not shown as text on the site | Private identifier; it appears only inside the repository URL (`tsis01-24B031602`) because the course requires that name (review R-11) |
 | Languages spoken | Public | Relevant to skills |
 | Courses outside KBTU (Korean, Java, testing) | Public | Achievements; no group numbers or exam dates |
 | Public GitHub projects | Public | Already public; link only to public repositories |
