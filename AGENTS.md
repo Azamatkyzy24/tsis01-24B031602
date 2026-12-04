@@ -33,6 +33,9 @@ npx -p @mermaid-js/mermaid-cli mmdc -i docs/diagrams/sitemap.mmd -o docs/diagram
 
 There is no build step. Do not add one.
 
+**Deploying a change:** bump the `?v=` version on the CSS and JS links in `index.html` and `404.html`
+(e.g. `style.css?v=20261204b` → `?v=20261205a`), then upload. Without it browsers and the host keep the old files.
+
 ## Conventions
 
 - **Texts**: every visible text, `title`, `alt`, `aria-label`, placeholder and validation message

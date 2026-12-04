@@ -54,6 +54,14 @@ part of, so `submission/04_Demo.txt` names the tag.
 | Unknown URL `/abc` shows the site's own 404 page (`.htaccess` `ErrorDocument` works) | PASS | T-33 |
 | "Source code" link opens the public GitHub repository | PASS | T-29 follow-up |
 
+## Redeploy after the redesign
+
+After the pastel redesign (exchange 07), `htdocs-upload.zip` was unpacked into `htdocs`, but the live site still
+looked unchanged. The most likely cause is caching: the browser and the host kept serving the old
+`css/style.css` under the same address. Fix: the CSS and JS links
+now carry a version (`style.css?v=20261204b`), so a new version is a new address and is always downloaded.
+The version must be bumped on every deploy (AGENTS.md).
+
 ## Hosting limitations
 
 - During setup the InfinityFree dashboard showed "Control Panel on https://cpanel.infinityfree.com unreachable".
