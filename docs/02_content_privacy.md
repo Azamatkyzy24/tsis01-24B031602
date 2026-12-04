@@ -17,10 +17,11 @@ Every text exists in all three languages in `src/js/i18n.js` (one key, three val
 | privacy | Short privacy statement | ✓ | ✓ | ✓ | Written for this site | Aidana |
 | metadata | `<title>`, description, nav labels, buttons, validation messages | ✓ | ✓ | ✓ | Written for this site | Aidana |
 | Avatar | Initials "AA" drawn in CSS, no photo | — | — | — | Own work | Aidana |
-| Icons | Hand-written inline SVG (menu, external link) | — | — | — | Own work | Aidana |
+| Icons | Hand-written inline SVG (menu, squiggle), Unicode symbols | — | — | — | Own work | Aidana |
+| Fonts | Nunito, Caveat (self-hosted, SIL OFL 1.1) | — | — | — | Google Fonts open-source projects | The Nunito and Caveat Project Authors |
 | Favicon | Inline SVG with initials | — | — | — | Own work | Aidana |
 
-No photographs, certificates, fonts, icon packs or other third-party files are used.
+No photographs, certificates, icon packs or other third-party files are used, except two open-licence fonts.
 See [LICENSES.md](../LICENSES.md).
 
 ## Public / private / omitted

@@ -37,6 +37,7 @@ src/
   js/i18n.js      texts: one entry per key with kk / ru / en side by side
   js/app.js       language switcher, mobile menu, contact form, reveal animation
   favicon.svg     own initials icon
+  fonts/          Nunito and Caveat (woff2, SIL OFL 1.1) + licence texts
 tools/
   sync_fallback.py  checks translations, copies English into the HTML fallback
 ```
@@ -101,12 +102,23 @@ SEO. The English fallback keeps the page usable without JavaScript.
 Reason: privacy and security (NFR-03, NFR-04) are more important than convenience here. The
 e-mail address is also shown as plain text so it can be copied.
 
-### DD-03: No CSS framework and no external fonts or CDNs
+### DD-03: No CSS framework and no CDNs; fonts self-hosted
 
 | Option | For | Against |
 | --- | --- | --- |
-| **Chosen:** hand-written CSS with custom properties and system fonts | No third-party requests, no licences to track, small page, no mixed-content risk | More CSS to write by hand; fewer ready components |
-| Bootstrap / Tailwind from a CDN | Fast to build, known components | External request on every visit, unused CSS, CDN must stay on HTTPS |
+| **Chosen:** hand-written CSS with custom properties; two open-licence fonts (Nunito, Caveat) served from `src/fonts/` | No third-party requests, small page, no mixed-content risk; the fonts give the site its own handwritten, friendly character and cover all Kazakh letters | More CSS to write by hand; two font licences to record (SIL OFL 1.1) |
+| Bootstrap / Tailwind / Google Fonts from a CDN | Fast to build, known components | External request on every visit (privacy: the visitor's IP goes to a third party), unused CSS, CDN must stay on HTTPS |
+
+The first version used system fonts only. During the visual redesign (pastel "scrapbook" look, exchange 07)
+the fonts were added as local files, so the "no external requests" rule still holds. The browser downloads only
+the subsets a page needs (`unicode-range`): about 100 KB for one language.
+
+### Visual design
+
+Pastel palette (pink, lavender, mint, peach, sky, butter) on a soft colour-blob background, cards that look
+taped into a scrapbook (a different washi-tape colour per section), hand-written section titles with a
+squiggle underline, rounded pill buttons and a gently floating avatar. Text colours stay dark on light (and
+light on dark in dark mode) to keep WCAG AA contrast; the animation stops when the visitor prefers reduced motion.
 
 ## Reused components
 

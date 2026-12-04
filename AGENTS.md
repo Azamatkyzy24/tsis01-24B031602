@@ -44,7 +44,9 @@ There is no build step. Do not add one.
 - **Safety**: insert texts with `textContent` / `setAttribute`, never `innerHTML`. No inline `on*=` handlers, no inline `<script>`.
 - **Grader markers** must not be renamed: `data-testid="lang-kk|lang-ru|lang-en|menu"` and
   `data-section="intro|education|subjects|activities|projects|plans|contact|privacy"`.
-- **CSS**: colours, radius and spacing only through the custom properties in `:root`; menu breakpoint 1099 px, small phones 560 px.
+- **CSS**: colours, radius and spacing only through the custom properties in `:root` (pastel palette `--pink`, `--lavender`, `--mint`, `--peach`, `--sky`, `--butter`; text colours `--ink`, `--muted`, `--accent`, `--accent-2` must keep AA contrast); menu breakpoint 1099 px, one column below 900 px, small phones 560 px.
+- **Fonts**: only the self-hosted Nunito (body) and Caveat (handwritten titles) in `src/fonts/`; never load fonts from a CDN.
+- **Hidden text**: never use `display: none` on text that names a link or button; use the visually-hidden pattern so it keeps its accessible name.
 - **Accessibility**: semantic landmarks, headings in order, touch targets ≥ 44 px, visible `:focus-visible`, respect `prefers-reduced-motion`.
 - **Links**: only `https://`; external links get `target="_blank" rel="noopener noreferrer"` and a translated "opens in a new tab" hint.
 - **Privacy**: never add a phone number, address, grades, student documents, private photos or names of other people without written permission.

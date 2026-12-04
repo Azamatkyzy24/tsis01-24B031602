@@ -44,7 +44,8 @@ python3 tests/run_checks.py https://24b031602.freedev.app
 | First run (placeholders still in place) | 2026-12-04 | 19 passed, 3 failed (T-04, T-10, T-17: placeholders) |
 | After agentic review fixes | 2026-12-04 | 20 passed, 3 failed (same placeholders); new T-25 |
 | After real content | 2026-12-04 | 23 passed, 0 failed |
-| After defect fix T-26 and refactoring | 2026-12-04 | **24 passed, 0 failed** (`tests/results_local.json`) |
+| After defect fix T-26 and refactoring | 2026-12-04 | 24 passed, 0 failed |
+| After pastel redesign (T-15 now also scans 375 px) | 2026-12-04 | 23 passed, 1 failed (T-15: brand link without a name on phones) → fixed → **24 passed, 0 failed** (`tests/results_local.json`) |
 
 `tools/sync_fallback.py --check` also verifies that every text exists in kk, ru and en.
 
@@ -78,6 +79,7 @@ confirmed it in writing ("все работает", screenshot with her name blu
 | Education card stretched with empty space | Screenshot review | `align-items: start` | commit `28c7666` |
 | 6 Kazakh/Russian wording problems, wrong Russian level | Aidana (T-27, T-28) | Rewritten | commits `3128d53`, `820544b` |
 | Footer Privacy link looked dead at page bottom | Aidana (T-29) | Highlight + focus target | commit `4da1e69`, T-26 |
+| Brand link had no accessible name on phones (name hidden with `display: none`); existed since the first version, unnoticed because axe only scanned 1280 px | axe-core at 375 px (T-15), added during the redesign | Visually-hidden name instead of `display: none` | exchange 07, T-15 |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 

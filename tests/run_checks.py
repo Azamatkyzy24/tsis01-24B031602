@@ -211,7 +211,18 @@ def run():
                         return r.violations.map(v => v.id + ' (' + v.nodes.length + ')'); }""")
                     total += [f"{scheme}/{lg}: {v}" for v in res]
             page.emulate_media(color_scheme="light")
-            record("T-15", not total, "axe-core WCAG 2.1 A/AA violations: " + ("none" if not total else "; ".join(total)))
+            # same scan on a 375 px phone screen (found a nameless brand link once the name was hidden)
+            phone = browser.new_context(viewport={"width": 375, "height": 740}, reduced_motion="reduce")
+            pp = phone.new_page()
+            for lg in LANGS:
+                pp.goto(BASE + f"/?lang={lg}", wait_until="networkidle")
+                pp.add_script_tag(path=str(AXE))
+                res = pp.evaluate("""async () => { const r = await axe.run(document,
+                    {runOnly: {type: 'tag', values: ['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
+                    return r.violations.map(v => v.id + ' (' + v.nodes.length + ')'); }""")
+                total += [f"375px/{lg}: {v}" for v in res]
+            phone.close()
+            record("T-15", not total, "axe-core WCAG 2.1 A/AA violations (1280 px light+dark, 375 px): " + ("none" if not total else "; ".join(total)))
         else:
             record("T-15", False, "axe-core not installed (run npm install in tests/)")
 

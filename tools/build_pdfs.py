@@ -128,6 +128,7 @@ def report():
                       "presentation (`css/style.css`) and behaviour (`js/app.js`).")
                  + md(impl)
                  + img("docs/evidence/first-output_desktop_en.png", "First usable output, desktop, English (with placeholders)")
+                 + img("docs/evidence/redesign_desktop_kk.png", "Final pastel design after the redesign (exchange 07), desktop, Kazakh")
                  + md("# Commit history\n\n```\n" + log + "\n```"))
 
     texts_count = len(re.findall(r'^  "[^"]+": \{', (ROOT / "src/js/i18n.js").read_text(encoding="utf-8"), flags=re.M))
@@ -146,7 +147,7 @@ def report():
 Machine-assisted texts were reviewed by Aidana, a native Kazakh and Russian speaker. Six problems were
 found and fixed (tests T-27, T-28; `ai/exchange-03.md`), for example «Сәлем, мен Айданамын» instead of a word-for-word
 copy of "Hi, I'm Aidana", and plain-language explanations of "cookie" and "localStorage".
-""") + img("docs/evidence/manual/m04_hosted_kk_desktop.png", "Deployed site in Kazakh"))
+""") + img("docs/evidence/manual/m04_hosted_kk_desktop.png", "Deployed site in Kazakh (first launch, before the pastel redesign)"))
 
     parts.append("<h1>6. Testing, security and quality (T6)</h1>" + md(DOCS / "04_testing.md"))
     parts.append("<h2>Executed tests (tests.csv)</h2>" + csv_table(DOCS / "tests.csv", ["test_id", "ac_id", "category", "steps", "actual", "result", "fix"]))

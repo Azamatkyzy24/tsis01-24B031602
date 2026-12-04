@@ -3,7 +3,7 @@
 ## AI workflow
 
 All AI work used **Claude (claude.ai, agent mode with file and shell tools), model Claude Opus 5.5**.
-Each exchange is saved in [`ai/`](../ai/) with the exact prompt, the complete response and an evaluation.
+Each exchange is saved in [`ai/`](../ai/) (seven exchanges; 07 is the visual redesign after launch) with the exact prompt, the complete response and an evaluation.
 
 Context engineering: the assistant did not start from a vague prompt. It received the course
 brief, the submission guide and the template. Before generating code, requirements

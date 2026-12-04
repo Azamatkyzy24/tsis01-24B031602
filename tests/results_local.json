@@ -90,7 +90,7 @@
     {
       "test_id": "T-15",
       "result": "PASS",
-      "actual": "axe-core WCAG 2.1 A/AA violations: none",
+      "actual": "axe-core WCAG 2.1 A/AA violations (1280 px light+dark, 375 px): none",
       "evidence": "",
       "base": "http://localhost:8765"
     },
@@ -125,7 +125,7 @@
     {
       "test_id": "T-20",
       "result": "PASS",
-      "actual": "total size 68 KB in 4 files; load event after 29 ms",
+      "actual": "total size 164 KB in 6 files; load event after 89 ms",
       "evidence": "",
       "base": "http://localhost:8765"
     },

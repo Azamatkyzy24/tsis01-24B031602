@@ -1,7 +1,7 @@
 # Sources and licenses
 
-No photographs, icon packs, fonts, CSS frameworks or JavaScript libraries are included in the
-published website (`src/`). Everything listed below as "own work" was written for this project
+No photographs, icon packs, CSS frameworks or JavaScript libraries are included in the
+published website (`src/`). Two open-licence fonts are included (below). Everything listed below as "own work" was written for this project
 by Aidana Azamatkyzy with an AI coding assistant (Claude, Anthropic) and reviewed by her. The AI exchanges are in `ai/`.
 
 | Item | Source | Owner | License |
@@ -11,8 +11,10 @@ by Aidana Azamatkyzy with an AI coding assistant (Claude, Anthropic) and reviewe
 | `src/js/app.js`, `src/js/i18n.js` | Own work | Aidana Azamatkyzy | All rights reserved |
 | Site texts in kk / ru / en | Own work | Aidana Azamatkyzy | All rights reserved |
 | Initials avatar "AA" (CSS) and `favicon.svg` | Own work | Aidana Azamatkyzy | All rights reserved |
-| Menu icon (inline SVG, three lines) | Own work | Aidana Azamatkyzy | All rights reserved |
-| System fonts (Georgia, system-ui) | Installed on the visitor's device; not distributed | Font vendors | Not distributed by this site |
+| Menu icon (inline SVG, three lines), squiggle underline (inline SVG in CSS) | Own work | Aidana Azamatkyzy | All rights reserved |
+| Font **Nunito** (variable, woff2: latin, latin-ext, cyrillic, cyrillic-ext) in `src/fonts/` | https://github.com/googlefonts/nunito, files from the `@fontsource-variable/nunito` 5.3.0 npm package | The Nunito Project Authors | SIL Open Font License 1.1 (`src/fonts/OFL-Nunito.txt`) |
+| Font **Caveat** 700 (woff2: latin, latin-ext, cyrillic, cyrillic-ext) in `src/fonts/` | https://github.com/googlefonts/caveat, files from the `@fontsource/caveat` 5.3.0 npm package | The Caveat Project Authors | SIL Open Font License 1.1 (`src/fonts/OFL-Caveat.txt`) |
+| Decorative symbols ✦ ✿ ♥ ↗ (Unicode characters drawn with the fonts above) | Unicode | — | Not copyrightable characters |
 | Diagrams and wireframes in `docs/diagrams/` | Own work, Mermaid / SVG source | Aidana Azamatkyzy | All rights reserved |
 
 ## Development tools (not published on the website)
