@@ -17,6 +17,9 @@ Options -Indexes
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "DENY"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # Only our own files may load (review R-02). No form-action needed: the form never submits.
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+  # HSTS is added only after HTTPS is confirmed on the hosted subdomain (see docs/06_deployment.md).
 </IfModule>
 
 # 5) Correct character set and types
