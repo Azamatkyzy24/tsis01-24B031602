@@ -1,1 +1,41 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the language between Kazakh, Russian and English from every main page; the switch also changes <html lang>",high,1
+FR-02,FR,,"Home section shows the owner's name, current role and a short introduction",high,1
+FR-03,FR,,"Education section shows KBTU, the Information Systems major, expected graduation year and the previous high school",high,1
+FR-04,FR,,Subjects section lists completed KBTU subjects with a short accurate description of each,high,1
+FR-05,FR,,"Activities section shows hobbies, achievements and extracurricular activities",medium,1
+FR-06,FR,,Projects section describes projects and links only to repositories that are public and safe to publish,medium,2
+FR-07,FR,,Plans section describes future study and career plans,medium,1
+FR-08,FR,,Contact section offers an e-mail link and a form that validates input and opens the visitor's own e-mail client; nothing is stored on the server,medium,2
+FR-09,FR,,Privacy section states what data the site collects and what is deliberately not published,high,1
+FR-10,FR,,The chosen language is remembered between visits and can be set with a ?lang= link,low,2
+FR-11,FR,,Navigation links to every section; on narrow screens it collapses into a menu button,high,1
+NFR-01,NFR,,Responsiveness: no horizontal scrolling at 375 px width; layout works from 375 px to 1440 px,high,1
+NFR-02,NFR,,"Accessibility: semantic landmarks, skip link, visible keyboard focus, alt text on every image, WCAG AA text contrast",high,1
+NFR-03,NFR,,"Privacy: no phone number, home address, grades, ID numbers, documents or private photos are published",high,1
+NFR-04,NFR,,"Security: HTTPS only, no secrets in the repository, no third-party scripts, user input is never inserted as HTML",high,2
+NFR-05,NFR,,"Performance: no framework or build step, total page weight under 500 KB, page usable in under 2 s on a normal connection",medium,2
+NFR-06,NFR,,"Maintainability: all texts live in one translation file, styles use CSS custom properties, code follows AGENTS.md conventions",medium,1
+NFR-07,NFR,,Usability: language can be changed in one click and the active language is visibly and programmatically marked (aria-pressed),medium,1
+NFR-08,NFR,,"Compatibility: works in current Chrome, Firefox and Safari (WebKit)",medium,2
+NFR-09,NFR,,"Encoding and metadata: UTF-8, viewport meta tag and a meaningful translated <title> and description",high,1
+US-01,US,FR-01,"As a visitor I want to read the site in Russian or Kazakh, so that I understand it in my own language",high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian and <html lang> is ru",high,1
+AC-02,AC,US-01,"Given any language is active, When I select KK, Then all visible text is Kazakh, letters such as ә ғ қ ң ө ұ ү і display correctly and <html lang> is kk",high,1
+US-02,US,FR-03,"As a recruiter I want to find education details quickly, so that I can check the candidate's background",high,1
+AC-03,AC,US-02,"Given the home page, When I click Education in the navigation, Then the Education section with KBTU, the major and the high school is shown",high,1
+US-03,US,FR-11,"As a phone user I want to navigate the site comfortably, so that I do not need a computer",high,1
+AC-04,AC,US-03,"Given a 375 px wide screen, When the page loads, Then there is no horizontal scrolling and the menu button and language buttons are visible",high,1
+AC-05,AC,US-03,"Given a 375 px wide screen, When I open the menu and choose Projects, Then the menu closes and the Projects section is shown",high,1
+US-04,US,FR-06,"As a recruiter I want to open the candidate's public projects, so that I can see real work",medium,2
+AC-06,AC,US-04,"Given the Projects section, When I click a project link, Then a public HTTPS page opens in a new tab",medium,2
+US-05,US,FR-08,"As a visitor I want to contact Aidana without seeing her phone number, so that she keeps her privacy and I can still reach her",medium,2
+AC-07,AC,US-05,"Given the contact form, When I submit it with empty or invalid fields, Then a validation message appears in the current language and nothing is sent",medium,2
+AC-08,AC,US-05,"Given the contact form with valid fields, When I submit it, Then my e-mail client opens with the subject and message filled in",medium,2
+US-06,US,FR-09,"As a visitor I want to know what the site collects about me, so that I can trust it",high,1
+AC-09,AC,US-06,"Given the Privacy section, When I read it, Then it says there are no cookies, analytics or server-side storage and only the language choice is saved in my browser",high,1
+US-07,US,FR-10,"As a returning visitor I want my language to be remembered, so that I do not have to choose it again",low,2
+AC-10,AC,US-07,"Given I selected EN, When I reload the page, Then it opens in English",low,2
+US-08,US,NFR-02,"As a keyboard or screen-reader user I want to use the whole site, so that it is accessible to me",high,2
+AC-11,AC,US-08,"Given I use only the keyboard, When I press Tab on page load, Then a skip link is focused first and focus is always visible",high,2
+AC-12,AC,US-08,"Given any page, When it is checked automatically, Then every image has non-empty alt text",high,2
