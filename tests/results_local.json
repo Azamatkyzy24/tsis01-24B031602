@@ -125,7 +125,7 @@
     {
       "test_id": "T-20",
       "result": "PASS",
-      "actual": "total size 164 KB in 6 files; load event after 97 ms",
+      "actual": "total size 164 KB in 6 files; load event after 75 ms",
       "evidence": "",
       "base": "http://localhost:8765"
     },

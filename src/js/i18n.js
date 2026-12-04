@@ -48,7 +48,7 @@ window.TEXTS = {
     en: "Menu"
   },
   "nav.education": {
-    kk: "Білімі",
+    kk: "Білімім",
     ru: "Образование",
     en: "Education"
   },
@@ -58,12 +58,12 @@ window.TEXTS = {
     en: "Subjects"
   },
   "nav.activities": {
-    kk: "Белсенділік",
+    kk: "Жетістіктерім",
     ru: "Активности",
     en: "Activities"
   },
   "nav.projects": {
-    kk: "Жобалар",
+    kk: "Жобаларым",
     ru: "Проекты",
     en: "Projects"
   },
