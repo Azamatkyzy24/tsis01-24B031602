@@ -12,6 +12,8 @@
   --accent: #00657f;          /* 6.4:1 on --bg, AA for text */
   --accent-soft: #e0f0f3;
   --gold: #b7791f;
+  --danger: #b3261e;
+  --overlay-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
   --radius: 14px;
   --gap: clamp(1rem, 2.5vw, 1.75rem);
   --max: 1120px;
@@ -30,6 +32,8 @@
     --accent: #5cc8e0;
     --accent-soft: #163640;
     --gold: #e3b062;
+    --danger: #ff8a80;
+    --overlay-shadow: 0 8px 24px rgb(0 0 0 / 0.5);
     --shadow: none;
   }
 }
@@ -229,7 +233,8 @@ main:focus { outline: none; }
 
 /* contact form */
 .email-line { font-size: 1.1rem; font-weight: 600; }
-.form { display: grid; gap: 0.75rem; margin-top: 0.5rem; }
+.form { display: none; gap: 0.75rem; margin-top: 0.5rem; }   /* shown only with JS (review R-01) */
+.js .form { display: grid; }
 .field { display: grid; gap: 0.25rem; }
 .field label { font-weight: 600; font-size: 0.95rem; }
 .field input, .field textarea {
@@ -238,9 +243,8 @@ main:focus { outline: none; }
   padding: 0.6rem 0.7rem; width: 100%;
 }
 .field textarea { resize: vertical; min-height: 6rem; }
-.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: #c0392b; }
-.error { color: #b3261e; font-size: 0.88rem; margin: 0; min-height: 0; }
-@media (prefers-color-scheme: dark) { .error { color: #ff8a80; } }
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: var(--danger); }
+.error { color: var(--danger); font-size: 0.88rem; margin: 0; }
 .form-note { font-size: 0.85rem; color: var(--muted); margin: 0; }
 .form-status { font-weight: 600; color: var(--accent); margin: 0; }
 .form .btn { justify-self: start; }
@@ -257,27 +261,31 @@ main:focus { outline: none; }
 .notfound .code { font-family: var(--font-head); font-size: 5rem; color: var(--accent); margin: 0; }
 
 /* reveal animation (disabled for reduced motion) */
-.js .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.6s ease, transform 0.6s ease; }
-.js .reveal.is-visible { opacity: 1; transform: none; }
+/* transform only: content is never invisible, even before the observer fires (review R-10) */
+.js .reveal { transform: translateY(14px); transition: transform 0.6s ease; }
+.js .reveal.is-visible { transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal { transform: none; transition: none; }
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 899px) {
+@media (max-width: 1099px) {
   .menu-button { display: inline-flex; }
   .site-nav {
     display: none;
     position: absolute; top: 100%; right: var(--gap); left: var(--gap);
     background: var(--surface); border: 1px solid var(--line);
-    border-radius: var(--radius); box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+    border-radius: var(--radius); box-shadow: var(--overlay-shadow);
     padding: 0.5rem;
   }
   .site-nav.is-open { display: block; }
   .site-nav ul { flex-direction: column; }
   .site-nav a { padding: 0.75rem; }
   .lang-switch { margin-left: auto; }
+}
+
+@media (max-width: 899px) {
   .grid { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -295,5 +303,5 @@ main:focus { outline: none; }
 
 @media print {
   .site-header, .form, .skip-link { display: none; }
-  .js .reveal { opacity: 1; transform: none; }
+  .js .reveal { transform: none; }
 }
