@@ -1,2 +1,4 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Azamatkyzy24/tsis01-24B031602
+Vibe platform project: TODO_SHARED_CHAT_LINK
+Vibe platform: Claude (claude.ai), model Claude Opus 5.5 - all AI exchanges are in ai/exchange-01.md ... exchange-06.md
+Website: https://24b031602.freedev.app/

@@ -25,7 +25,7 @@ python3 tools/sync_fallback.py            # add --check to only report
 
 # run all automated checks (local or hosted)
 python3 tests/run_checks.py http://localhost:8765
-python3 tests/run_checks.py https://<subdomain>.free.nf
+python3 tests/run_checks.py https://24b031602.freedev.app
 
 # render the diagrams
 npx -p @mermaid-js/mermaid-cli mmdc -i docs/diagrams/sitemap.mmd -o docs/diagrams/rendered/sitemap.png

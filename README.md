@@ -14,7 +14,7 @@ review → launch.
 
 ## Links
 
-- **Website (HTTPS):** TODO_SITE_URL
+- **Website (HTTPS):** https://24b031602.freedev.app/
 - **Repository:** https://github.com/Azamatkyzy24/tsis01-24B031602
 - **Release:** tag `v1.0`
 - **AI / vibe-coding platform:** Claude (claude.ai), model Claude Opus 5.5. Exchanges are in [`ai/`](ai/)
@@ -39,7 +39,7 @@ Automated checks (Chromium via Playwright + axe-core):
 pip install playwright && python3 -m playwright install chromium
 cd tests && npm install && cd ..
 python3 tests/run_checks.py http://localhost:8765            # local
-python3 tests/run_checks.py https://<your-subdomain>         # hosted site
+python3 tests/run_checks.py https://24b031602.freedev.app         # hosted site
 ```
 
 Deployment: upload the **contents** of `src/` (including the hidden `.htaccess`) to `htdocs/`
