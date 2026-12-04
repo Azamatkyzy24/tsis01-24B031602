@@ -1,16 +1,63 @@
-# Deployment and launch
+# T8. Deployment and launch
 
 ## Hosting platforms (all must use HTTPS)
 
+| Platform | Used for | URL | HTTPS |
+| --- | --- | --- | --- |
+| InfinityFree (free plan, free subdomain) | Hosting the website | https://24b031602.freedev.app/ | Yes, system-wide certificate for free subdomains |
+| GitHub | Public source repository | https://github.com/Azamatkyzy24/tsis01-24B031602 | Yes |
+| Claude (claude.ai) | AI coding assistant / vibe-coding platform | see `submission/02_Source.txt` | Yes |
+
+Nothing was bought: no paid hosting, domain or AI subscription was purchased for this project.
+
 ## Public URL
+
+**https://24b031602.freedev.app/**
 
 ## Release tag
 
+`v1.0` on the final commit (`git tag v1.0 && git push origin v1.0`). The full 40-character SHA is
+recorded in `submission/04_Demo.txt` and in the submission form (`git rev-parse v1.0`).
+
 ## Launch date
+
+4 December 2026: first upload and check of the live site.
+
+## Deployment steps
+
+1. Created an InfinityFree account and the free subdomain `24b031602.freedev.app` (the brief's suggested
+   pattern "StudentID.freedev.app").
+2. Tried to request an SSL certificate. InfinityFree answered that free subdomains no longer support custom
+   certificates and are protected automatically by a system-wide certificate, so no certificate was needed.
+3. Opened the File Manager, uploaded the **contents** of `src/` into `htdocs/` (`index.html`, `404.html`,
+   `favicon.svg`, `.htaccess`, `css/`, `js/`) and checked that the file sizes matched the local files.
+4. Deleted InfinityFree's placeholder files (`index2.html`, "files for your website should be uploaded here!").
+5. Opened the public URL and checked it (see below).
 
 ## Screenshots
 
+| Screenshot | File |
+| --- | --- |
+| Uploaded files in `htdocs` (File Manager) | `docs/evidence/manual/deploy_htdocs_files.png` |
+| Live site, Kazakh, desktop | `docs/evidence/manual/m04_hosted_kk_desktop.png` |
+
+<!-- HOSTED_SCREENSHOTS -->
+
 ## Checks on hosted site
+
+| Check | Result | Test |
+| --- | --- | --- |
+| Site opens from the free subdomain, Kazakh version correct | PASS | T-30 |
+
+<!-- HOSTED_CHECKS -->
 
 ## Hosting limitations
 
+- During setup the InfinityFree dashboard showed "Control Panel on https://cpanel.infinityfree.com unreachable".
+  This was an outage on the host's side. The File Manager still worked.
+- Custom SSL certificates are not available for free subdomains; HTTPS depends on InfinityFree's
+  shared certificate.
+- PHP `mail()` is restricted on free hosting, so the contact form opens the visitor's own e-mail app (DD-02).
+- A new free subdomain can take some time before it resolves everywhere.
+- The automated checks could not be run from the AI assistant's environment against the live site, because its
+  network only allows package registries and GitHub. Hosted checks were run from Aidana's laptop.
