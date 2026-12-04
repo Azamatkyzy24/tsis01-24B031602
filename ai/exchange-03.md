@@ -1,21 +1,65 @@
 ---
 id: 3
-date:
-tool:
-model:
-stage: testing
+date: 2026-12-04
+tool: Claude (claude.ai, agent mode with file and shell tools)
+model: Claude Opus 5.5
+stage: debugging
 ---
 ## Prompt summary
 
+Aidana reviewed the Kazakh and Russian versions in the live preview as a native speaker and
+reported five defects with screenshots: an unexplained technical term ("cookie", "localStorage"),
+a wrong fact (Russian level), an unnatural button label, a wrong verb form and a wrong
+translation of "при Посольстве" ("жанындағы").
+
 ## Exact prompt
+
+Attachments: six screenshots of the preview (privacy block in ru and kk, language tags in ru,
+the "Маған жазу" button, the subjects note in kk, the Korean-course item in kk).
+
+```text
+1. почему cookie не меняется ни на русском ни на казахском, могут же быть люди которые не знают что это такое. 2. Сделай чтобы русский язык стоял как продвинутый а не родной во всех языках. 3. Маған жазу замени Менімен байланысу. 4. Бағала жарияланбайды емес, Бағалар жарияланбаған. 5. Корей Республикасы Елшілігі жанындағы... деген сөйлемдегі жанындағы деп аударған қате, дұрыстап аудар.
+```
 
 ## Complete response
 
+The assistant changed five keys in `src/js/i18n.js` and the English fallback in `src/index.html`.
+It re-ran the checks (23 passed, 0 failed), republished the preview and replied:
+
+> Все 5 пунктов исправлены, превью уже обновлено. Все 23 автоматические проверки снова проходят.
+>
+> 1. **Cookie.** Теперь на каждом языке рядом стоит объяснение простыми словами:
+>    - RU: «не использует куки-файлы (cookie — небольшие файлы для отслеживания посетителей)…»
+>    - KK: «cookie файлдарын (келушілерді бақылауға арналған шағын файлдар)…»
+>    - EN: «no cookies (small files that track visitors)…»
+>
+>    Само слово cookie осталось в скобках: это общепринятый термин, и автоматическая проверка T-11 ищет его в тексте. «localStorage» тоже теперь пояснено: «локальное хранилище браузера» / «браузеріңіздің жергілікті жады».
+> 2. **Русский язык:** на всех трёх языках теперь «продвинутый»: «Орыс тілі — жоғары деңгей», «Русский — продвинутый», «Russian — advanced».
+> 3. **Кнопка:** «Маған жазу» заменено на «Менімен байланысу».
+> 4. **Оценки:** теперь «Бағалар жарияланбаған».
+> 5. **Корейский:** теперь «Корея Республикасы Елшілігінің Корей білім беру орталығында корей тілін оқимын, қазір 3-деңгейдемін.» Русский вариант («при Посольстве») остался без изменений, там это обычная формулировка.
+>
+> Эти исправления — хорошее доказательство для отчёта: требование T5 говорит, что переводы должен проверить сам студент. Это записано как отдельный AI-обмен (этап debugging): 5 дефектов перевода, которые нашла ты и исправил ИИ. Если найдёшь ещё что-то в казахской или русской версии, присылай так же.
+
 ## Output used
+
+All five corrections (commit after this file, "fix: translation defects found in native-speaker review").
 
 ## Problems found
 
+- These were real defects in AI-generated text. The automated checks could not find them: T-01/T-02
+  only prove that the text *is* Kazakh/Russian, not that it is correct or natural.
+- The English version also had the unexplained term, so it was changed too for consistency.
+- The fact "Russian — native" came from earlier saved notes, not from this assignment. It was wrong for
+  the site, which shows why every fact must be checked by the owner.
+
 ## Changes made
+
+`intro.tag2` (kk/ru/en), `intro.ctaContact` (kk), `subjects.note` (kk), `activities.a1d` (kk),
+`privacy.p1` (kk/ru/en); English fallback in `index.html` for `intro.tag2` and `privacy.p1`.
 
 ## Verification sources
 
+- Aidana's native-speaker review (this prompt).
+- `python3 tests/run_checks.py http://localhost:8765`: 23 passed (T-11 still finds "cookie" and
+  "localStorage" in all languages; T-25 confirms the HTML fallback equals English).

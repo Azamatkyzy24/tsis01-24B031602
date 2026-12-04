@@ -27,10 +27,10 @@ window.I18N = {
     "intro.lead": "Мен Қазақстан-Британ техникалық университетінде Ақпараттық жүйелер мамандығы бойынша 3-курста оқимын. Бағдарламалық қамтамасыз етудің сапасын тексеру (QA) мен деректерді талдауға қызығамын. Жүйені тексермес немесе жақсартпас бұрын, оның қалай жұмыс істейтінін түсінгенді ұнатамын.",
     "intro.tagsLabel": "Мен білетін тілдер",
     "intro.tag1": "Қазақ тілі — ана тілі",
-    "intro.tag2": "Орыс тілі — ана тілі",
+    "intro.tag2": "Орыс тілі — жоғары деңгей",
     "intro.tag3": "Ағылшын тілі — жоғары деңгей",
     "intro.tag4": "Корей тілі — орта деңгей",
-    "intro.ctaContact": "Маған жазу",
+    "intro.ctaContact": "Менімен байланысу",
     "intro.ctaProjects": "Жобаларды көру",
 
     "education.title": "Білімі",
@@ -42,7 +42,7 @@ window.I18N = {
     "education.schoolText": "Мектепті бітірген соң ҚБТУ-ға Ақпараттық жүйелер мамандығына түстім.",
 
     "subjects.title": "Пәндер",
-    "subjects.note": "ҚБТУ-дағы пәндердің бір бөлігі. Бағалар жарияланбайды.",
+    "subjects.note": "ҚБТУ-дағы пәндердің бір бөлігі. Бағалар жарияланбаған.",
     "subjects.doneTitle": "Аяқталған",
     "subjects.nowTitle": "Осы семестрде",
     "subjects.s1": "Алгоритмдер және деректер құрылымдары", "subjects.s1d": "Сұрыптау, іздеу, графтар және алгоритмдердің тиімділігін бағалау.",
@@ -60,7 +60,7 @@ window.I18N = {
 
     "activities.title": "Жетістіктер мен белсенділік",
     "activities.a1": "Корей тілі",
-    "activities.a1d": "Корея Республикасы Елшілігі жанындағы Корей білім беру орталығында корей тілін оқимын, қазір 3-деңгейдемін.",
+    "activities.a1d": "Корея Республикасы Елшілігінің Корей білім беру орталығында корей тілін оқимын, қазір 3-деңгейдемін.",
     "activities.a4": "Спорт",
     "activities.a4d": "Аптасына бірнеше рет спорт залында жаттығамын.",
     "activities.a5": "Кітап оқу",
@@ -99,7 +99,7 @@ window.I18N = {
     "form.opening": "Пошта қолданбасы ашылуда. Егер ашылмаса, жоғарыдағы мекенжайға тікелей жазыңыз.",
 
     "privacy.title": "Құпиялылық",
-    "privacy.p1": "Бұл сайтта cookie файлдары, аналитика және серверде деректер сақтау жоқ. Тек таңдаған тіліңіз өз браузеріңізде (localStorage) сақталады, оны кез келген уақытта өшіре аласыз.",
+    "privacy.p1": "Бұл сайт cookie файлдарын (келушілерді бақылауға арналған шағын файлдар) және аналитиканы қолданбайды, деректерді серверде сақтамайды. Браузеріңіздің жергілікті жадында (localStorage) тек таңдаған тіліңіз сақталады, оны кез келген уақытта өшіре аласыз.",
     "privacy.p2": "Мен телефон нөмірімді, мекенжайымды, бағаларымды, құжаттарымды және жеке фотоларымды әдейі жарияламаймын.",
 
     "footer.copy": "© 2026 Айдана Азаматқызы",
@@ -152,7 +152,7 @@ window.I18N = {
     "intro.lead": "Я студентка 3 курса специальности «Информационные системы» в Казахстанско-Британском техническом университете. Меня интересуют тестирование программного обеспечения (QA) и анализ данных. Мне нравится сначала понять, как работает система, а потом проверять или улучшать её.",
     "intro.tagsLabel": "Языки, которыми я владею",
     "intro.tag1": "Казахский — родной",
-    "intro.tag2": "Русский — родной",
+    "intro.tag2": "Русский — продвинутый",
     "intro.tag3": "Английский — продвинутый",
     "intro.tag4": "Корейский — средний",
     "intro.ctaContact": "Написать мне",
@@ -224,7 +224,7 @@ window.I18N = {
     "form.opening": "Открывается почтовое приложение. Если этого не произошло, напишите напрямую на адрес выше.",
 
     "privacy.title": "Конфиденциальность",
-    "privacy.p1": "На этом сайте нет cookie, аналитики и хранения данных на сервере. Только выбранный язык сохраняется в вашем браузере (localStorage), и вы можете удалить его в любой момент.",
+    "privacy.p1": "Этот сайт не использует куки-файлы (cookie — небольшие файлы для отслеживания посетителей) и аналитику и не хранит данные на сервере. В локальном хранилище вашего браузера (localStorage) сохраняется только выбранный язык, и вы можете удалить его в любой момент.",
     "privacy.p2": "Я сознательно не публикую номер телефона, адрес, оценки, документы и личные фотографии.",
 
     "footer.copy": "© 2026 Айдана Азаматкызы",
@@ -277,7 +277,7 @@ window.I18N = {
     "intro.lead": "I am a third-year Information Systems student at Kazakh-British Technical University. I am interested in software quality assurance (QA) and data analysis, and I like to understand how a system works before I test or improve it.",
     "intro.tagsLabel": "Languages I speak",
     "intro.tag1": "Kazakh — native",
-    "intro.tag2": "Russian — native",
+    "intro.tag2": "Russian — advanced",
     "intro.tag3": "English — advanced",
     "intro.tag4": "Korean — intermediate",
     "intro.ctaContact": "Contact me",
@@ -349,7 +349,7 @@ window.I18N = {
     "form.opening": "Your e-mail app is opening. If nothing happens, write to the address above directly.",
 
     "privacy.title": "Privacy",
-    "privacy.p1": "This site has no cookies, no analytics and no server-side storage. Only your language choice is saved in your own browser (localStorage), and you can clear it at any time.",
+    "privacy.p1": "This site uses no cookies (small files that track visitors) and no analytics, and it stores nothing on a server. Only your language choice is saved in your browser's local storage (localStorage), and you can clear it at any time.",
     "privacy.p2": "I deliberately do not publish my phone number, address, grades, documents or private photos.",
 
     "footer.copy": "© 2026 Aidana Azamatkyzy",
