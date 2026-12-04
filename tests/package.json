@@ -1,0 +1,6 @@
+{
+  "name": "tsis01-checks",
+  "private": true,
+  "description": "Only used to download axe-core for the accessibility check in run_checks.py",
+  "devDependencies": { "axe-core": "^4.10.0" }
+}

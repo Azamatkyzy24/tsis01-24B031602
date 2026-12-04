@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-04",
+  "base": "http://localhost:8765",
+  "browser": "Chromium (Playwright)",
+  "results": [
+    {
+      "test_id": "T-01",
+      "result": "PASS",
+      "actual": "html lang=ru; 0 untranslated elements; title in Russian=True",
+      "evidence": "docs/evidence/tests/local_t01_ru.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-02",
+      "result": "PASS",
+      "actual": "html lang=kk; 0 untranslated elements; Kazakh letters shown: әғқңөұүі",
+      "evidence": "docs/evidence/tests/local_t02_kk.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-03",
+      "result": "PASS",
+      "actual": "0 untranslated elements; aria-pressed: kk=false,ru=false,en=true",
+      "evidence": "docs/evidence/tests/local_t03_en.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-04",
+      "result": "FAIL",
+      "actual": "Education in view=True; contains KBTU=True; high school filled=False",
+      "evidence": "docs/evidence/tests/local_t04_education.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-07",
+      "result": "PASS",
+      "actual": "2 project links; all https + target=_blank + noopener=True",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-08",
+      "result": "PASS",
+      "actual": "messages=['Введите имя (не менее 2 символов).', 'Введите адрес электронной почты.', 'Сообщение должно содержать не менее 10 символов.']; focus on cf-name; page did not navigate=True",
+      "evidence": "docs/evidence/tests/local_t08_form_empty_ru.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-09",
+      "result": "PASS",
+      "actual": "e-mail error='Электрондық пошта мекенжайы дұрыс емес, мысалы: name@example.com.'; aria-invalid=true",
+      "evidence": "docs/evidence/tests/local_t09_form_invalid_kk.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-10",
+      "result": "FAIL",
+      "actual": "navigation requested to mailto:TODO_EMAIL; subject='Message from the website: Test'; body contains message=True",
+      "evidence": "docs/evidence/tests/local_t10_form_valid_en.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-11",
+      "result": "PASS",
+      "actual": "privacy mentions cookies and localStorage in kk/ru/en: [True, True, True]",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-12",
+      "result": "PASS",
+      "actual": "after reload lang=ru; with ?lang=kk lang=kk",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-13",
+      "result": "PASS",
+      "actual": "first focus=skip-link (top=12px); next element outline=solid",
+      "evidence": "docs/evidence/tests/local_t13_focus.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-14",
+      "result": "PASS",
+      "actual": "<img> count=0, without alt=0; role=img without label=0",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-15",
+      "result": "PASS",
+      "actual": "axe-core WCAG 2.1 A/AA violations: none",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-16",
+      "result": "PASS",
+      "actual": "pages with missing meta/buttons: none; missing data-section: none",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-17",
+      "result": "FAIL",
+      "actual": "103 keys; missing per language: none; empty/TODO values: 30; TODO in HTML: True; keys used but not defined: none",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-18",
+      "result": "PASS",
+      "actual": "http:// refs=0; third-party scripts=0; inline handlers=0; phone numbers=0",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-19",
+      "result": "PASS",
+      "actual": "broken in-page anchors=none; failed local files=none; unknown URL status=404 (custom 404 page only on hosting)",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-20",
+      "result": "PASS",
+      "actual": "total size 58 KB in 4 files; load event after 36 ms",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-21",
+      "result": "PASS",
+      "actual": "kk: scrollWidth=375px, buttons visible=True; ru: scrollWidth=375px, buttons visible=True; en: scrollWidth=375px, buttons visible=True",
+      "evidence": "docs/evidence/tests/local_t21_mobile_kk.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-22",
+      "result": "PASS",
+      "actual": "aria-expanded after open=true, after choosing Projects=false; Projects in view=True; after Esc=false",
+      "evidence": "docs/evidence/tests/local_t22_menu_open.png",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-23",
+      "result": "PASS",
+      "actual": "console errors on real pages (the deliberate 404 request is excluded): none",
+      "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-24",
+      "result": "PASS",
+      "actual": "without JavaScript: English content visible=True; hidden sections=0",
+      "evidence": "docs/evidence/tests/local_t24_nojs.png",
+      "base": "http://localhost:8765"
+    }
+  ]
+}
