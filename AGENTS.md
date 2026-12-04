@@ -20,6 +20,9 @@ python3 -m http.server 8765 --directory src          # open http://localhost:876
 pip install playwright && python3 -m playwright install chromium
 cd tests && npm install && cd ..                      # downloads axe-core
 
+# after changing texts: check translations and copy English into the HTML fallback
+python3 tools/sync_fallback.py            # add --check to only report
+
 # run all automated checks (local or hosted)
 python3 tests/run_checks.py http://localhost:8765
 python3 tests/run_checks.py https://<subdomain>.free.nf
@@ -33,9 +36,11 @@ There is no build step. Do not add one.
 ## Conventions
 
 - **Texts**: every visible text, `title`, `alt`, `aria-label`, placeholder and validation message
-  is a key in `src/js/i18n.js` and must exist in **all three** languages. Mark elements with
-  `data-i18n="key"` or `data-i18n-attr="attr:key"`. Key names: `section.item` (e.g. `projects.p1d`).
-- **English fallback**: `index.html` keeps the English text inside each element so the page works without JavaScript.
+  is one entry in `window.TEXTS` in `src/js/i18n.js`, with the three languages side by side:
+  `"projects.p1d": { kk: "…", ru: "…", en: "…" }`. Entries are grouped under a comment per section.
+  Mark elements with `data-i18n="key"` or `data-i18n-attr="attr:key"`. Key names: `section.item`.
+- **English fallback**: never edit the English text inside `index.html` / `404.html` by hand; run
+  `python3 tools/sync_fallback.py`, which copies it from `i18n.js` and reports missing translations.
 - **Safety**: insert texts with `textContent` / `setAttribute`, never `innerHTML`. No inline `on*=` handlers, no inline `<script>`.
 - **Grader markers** must not be renamed: `data-testid="lang-kk|lang-ru|lang-en|menu"` and
   `data-section="intro|education|subjects|activities|projects|plans|contact|privacy"`.
@@ -50,7 +55,7 @@ There is no build step. Do not add one.
 
 A change is done when:
 
-1. `python3 tests/run_checks.py http://localhost:8765` shows **0 failed** checks.
+1. `python3 tools/sync_fallback.py --check` reports no problems and `python3 tests/run_checks.py http://localhost:8765` shows **0 failed** checks.
 2. All acceptance criteria AC-01 … AC-12 in `docs/requirements.csv` still pass (`docs/tests.csv`).
 3. The page has no horizontal scroll at 375 px in kk, ru and en.
 4. New or changed texts were reviewed by Aidana in Kazakh and Russian.

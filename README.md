@@ -54,6 +54,7 @@ LICENSES.md          source, owner and licence of every item
 submission.json      data for the submission form
 src/                 the website exactly as uploaded to htdocs
   index.html, 404.html, .htaccess, favicon.svg, css/style.css, js/app.js, js/i18n.js
+tools/               sync_fallback.py (translation check, English fallback generator)
 tests/               run_checks.py (automated checks), results_*.json
 docs/
   01_requirements.md … 08_checkpoints.md   T1–T8 documentation

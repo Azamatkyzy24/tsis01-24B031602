@@ -34,13 +34,18 @@ src/
   404.html        not-found page with the same header and language buttons
   .htaccess       HTTPS redirect, custom 404, security headers
   css/style.css   all styles; colours and spacing are CSS custom properties
-  js/i18n.js      dictionary: one object per language (kk, ru, en)
+  js/i18n.js      texts: one entry per key with kk / ru / en side by side
   js/app.js       language switcher, mobile menu, contact form, reveal animation
   favicon.svg     own initials icon
+tools/
+  sync_fallback.py  checks translations, copies English into the HTML fallback
 ```
 
 `index.html` contains the English text as a fallback, so the page is readable even if
-JavaScript fails. Every translatable element has a `data-i18n="key"` attribute; attributes
+JavaScript fails. That fallback is generated from `i18n.js` by `tools/sync_fallback.py`, so it
+cannot drift from the dictionary (review R-03). `i18n.js` stores each key once with its three
+translations side by side (`window.TEXTS`) and builds the per-language tables (`window.I18N`)
+that `app.js` reads. Every translatable element has a `data-i18n="key"` attribute; attributes
 use `data-i18n-attr="attr:key"` (for example `aria-label` or `placeholder`).
 
 ## Navigation

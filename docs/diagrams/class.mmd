@@ -1,10 +1,20 @@
 %% Class diagram of the JavaScript modules (logical view)
 classDiagram
+    class TEXTS {
+        +key → kk, ru, en
+    }
     class I18N {
         +Object kk
         +Object ru
         +Object en
     }
+    class SyncFallback {
+        <<tools/sync_fallback.py>>
+        +checkCompleteness()
+        +copyEnglishIntoHtml()
+    }
+    I18N ..> TEXTS : built from
+    SyncFallback ..> TEXTS : reads
     class LanguageSwitcher {
         +String current
         +SUPPORTED = ["kk","ru","en"]
