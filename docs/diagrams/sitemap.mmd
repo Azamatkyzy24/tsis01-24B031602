@@ -1,0 +1,14 @@
+%% Sitemap: one main page with eight anchored sections, plus a 404 page
+flowchart TD
+    root["index.html<br/>(single main page)"]
+    root --> intro["#intro<br/>Home / introduction"]
+    root --> edu["#education<br/>KBTU, major, high school"]
+    root --> sub["#subjects<br/>Completed subjects"]
+    root --> act["#activities<br/>Hobbies, achievements"]
+    root --> proj["#projects<br/>Public projects"]
+    root --> plans["#plans<br/>Future plans"]
+    root --> contact["#contact<br/>E-mail and form"]
+    root --> privacy["#privacy<br/>Privacy statement"]
+    nf["404.html<br/>Not-found page"] -. "link back" .-> root
+    lang{{"Language buttons KK / RU / EN<br/>in the header, visible everywhere"}} --- root
+    lang --- nf

@@ -1,0 +1,19 @@
+%% Component diagram: static site, no server code
+flowchart LR
+    subgraph Browser["Visitor's browser"]
+        HTML["index.html / 404.html<br/>semantic markup, data-i18n keys,<br/>data-section, data-testid"]
+        CSS["css/style.css<br/>custom properties, responsive grid"]
+        APP["js/app.js<br/>language switcher, mobile menu,<br/>contact form, reveal animation"]
+        I18N["js/i18n.js<br/>kk / ru / en dictionary"]
+        LS[("localStorage<br/>key: lang")]
+        MAIL["Visitor's e-mail client"]
+    end
+    subgraph Host["InfinityFree (HTTPS)"]
+        HT["htdocs/<br/>static files + .htaccess"]
+    end
+    HT -- "HTTPS GET" --> HTML
+    HTML --> CSS
+    HTML --> APP
+    APP --> I18N
+    APP <--> LS
+    APP -- "mailto: link" --> MAIL

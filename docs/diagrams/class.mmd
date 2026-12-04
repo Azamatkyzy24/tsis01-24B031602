@@ -1,0 +1,35 @@
+%% Class diagram of the JavaScript modules (logical view)
+classDiagram
+    class I18N {
+        +Object kk
+        +Object ru
+        +Object en
+    }
+    class LanguageSwitcher {
+        +String current
+        +SUPPORTED = ["kk","ru","en"]
+        +detectInitial() String
+        +apply(lang)
+        -translateText()
+        -translateAttributes()
+        -updateButtons()
+        -save(lang)
+    }
+    class MobileMenu {
+        +Boolean open
+        +toggle()
+        +close()
+    }
+    class ContactForm {
+        +validate() Boolean
+        -showError(field, key)
+        +buildMailto() String
+        +submit(event)
+    }
+    class Reveal {
+        +observe(sections)
+    }
+    LanguageSwitcher --> I18N : reads
+    ContactForm --> LanguageSwitcher : current language for messages
+    ContactForm --> I18N : validation texts
+    MobileMenu ..> LanguageSwitcher : labels re-translated
