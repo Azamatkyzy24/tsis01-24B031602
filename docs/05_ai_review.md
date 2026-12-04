@@ -12,6 +12,15 @@ questions about my real facts. The reviewer agent got the requirements file, the
 the grader's hard rules, the hosting constraints and the test script. These are listed in the prompt in
 [`ai/exchange-06.md`](../ai/exchange-06.md).
 
+## How the exchanges came about
+
+After the first exchanges, the assistant told me which workflow stages still had no exchange and gave example
+prompts (exchange 02, end of the reply). I did not stage those exchanges with prepared answers. The testing and
+debugging exchanges (03, 04) came from real problems I found myself in the preview: wrong Kazakh and Russian
+wording and a footer link that seemed dead. For refactoring (05) I used the suggested wording ("refactor the code
+to make translations easier to maintain") because it described a real maintenance problem: changing one sentence
+meant editing three places. The redesign (07) was my own idea after launch.
+
 ## Context given to the agent
 
 A separate reviewer agent was started. It had not seen the code being written. It was given:

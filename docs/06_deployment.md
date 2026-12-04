@@ -30,8 +30,10 @@ part of, so `submission/04_Demo.txt` names the tag.
    pattern "StudentID.freedev.app").
 2. Tried to request an SSL certificate. InfinityFree answered that free subdomains no longer support custom
    certificates and are protected automatically by a system-wide certificate, so no certificate was needed.
-3. Opened the File Manager, uploaded the **contents** of `src/` into `htdocs/` (`index.html`, `404.html`,
+3. Opened the File Manager, uploaded the **contents** of `src/` into `htdocs/` (first launch: `index.html`, `404.html`,
    `favicon.svg`, `.htaccess`, `css/`, `js/`) and checked that the file sizes matched the local files.
+   Since the redesign `src/` also contains `fonts/` and `img/`; the current upload is the whole `src/` folder as one
+   zip, unpacked with **Upload & Unzip** in `htdocs`.
 4. Deleted InfinityFree's placeholder files (`index2.html`, "files for your website should be uploaded here!").
 5. Opened the public URL and checked it (see below).
 
@@ -61,6 +63,13 @@ looked unchanged. The most likely cause is caching: the browser and the host kep
 `css/style.css` under the same address. Fix: the CSS and JS links
 now carry a version (`style.css?v=20261204b`), so a new version is a new address and is always downloaded.
 The version must be bumped on every deploy (AGENTS.md).
+
+Redeploy steps used for every later change (redesign, Kazakh titles, profile photo):
+
+1. Bump the `?v=` version in `index.html` and `404.html`.
+2. Zip the contents of `src/` (now: `index.html`, `404.html`, `favicon.svg`, `.htaccess`, `css/`, `js/`, `fonts/`, `img/`).
+3. File Manager → `htdocs` → **Upload & Unzip**, allow overwrite.
+4. Open the site with Ctrl+F5 and check the change.
 
 ## Hosting limitations
 

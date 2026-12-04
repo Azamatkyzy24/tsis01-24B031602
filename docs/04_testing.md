@@ -8,7 +8,7 @@ Only tests that were really executed are listed. IDs T-05 and T-06 were never us
 
 | AC | Criterion (short) | Tests | Result |
 | --- | --- | --- | --- |
-| AC-01 | RU switch, `<html lang="ru">` | T-01, T-03 | PASS |
+| AC-01 | RU switch, `<html lang="ru">` | T-01, T-03, T-30 | PASS |
 | AC-02 | KK switch, Kazakh letters, `lang="kk"` | T-02, T-27, T-28, T-30 | PASS after fixes (T-27, T-28 found 6 translation defects) |
 | AC-03 | Education link shows KBTU, major, school | T-04 | PASS (failed first: placeholder) |
 | AC-04 | 375 px: no horizontal scroll, menu + language buttons visible | T-21, T-31 | PASS |

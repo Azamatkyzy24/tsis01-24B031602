@@ -64,7 +64,7 @@ permission (for example a chat message) will be saved before publishing.
 | Risk | What could happen | Control on this site |
 | --- | --- | --- |
 | Oversharing | Schedule, phone or location lets a stranger find me | Classification above; automated check that no phone pattern appears in the page |
-| Copyright | Reused photo, icon or font without a licence | No third-party assets at all; LICENSES.md lists own work only |
+| Copyright | Reused photo, icon or font without a licence | Only two third-party components: the fonts Nunito and Caveat (SIL OFL 1.1, licence texts shipped in `src/fonts/`). Everything else (photo, icons, texts, code) is my own work. Every item, with source, owner and licence, is listed in LICENSES.md |
 | False claims | AI adds achievements, certificates or skill levels that are not true | Every sentence reviewed by me against real facts; AI suggestions that invented facts were rejected (see 05_ai_review.md) |
 | Bias in generated text | AI uses clichés, gendered or exaggerated wording ("passionate rockstar developer"), or a weaker Kazakh version than English | Plain factual wording; Kazakh and Russian written and checked by a native speaker, not only machine-translated |
 | Account security | GitHub, InfinityFree or e-mail account taken over; credentials leaked in the repo | 2FA on GitHub and e-mail; strong unique InfinityFree password; credentials never committed; `git log -p` checked before release |

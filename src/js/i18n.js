@@ -566,9 +566,9 @@ window.TEXTS = {
     en: "This site uses no cookies (small files that track visitors) and no analytics, and it stores nothing on a server. Only your language choice is saved in your browser's local storage (localStorage), and you can clear it at any time."
   },
   "privacy.p2": {
-    kk: "Мен телефон нөмірімді, мекенжайымды, бағаларымды, құжаттарымды және жеке фотоларымды әдейі жарияламаймын.",
-    ru: "Я сознательно не публикую номер телефона, адрес, оценки, документы и личные фотографии.",
-    en: "I deliberately do not publish my phone number, address, grades, documents or private photos."
+    kk: "Мен телефон нөмірімді, мекенжайымды, бағаларымды және құжаттарымды әдейі жарияламаймын. Сайттағы жалғыз фото — профиль суретім, оны өз қалауыммен қойдым, онда орын туралы дерек жоқ.",
+    ru: "Я сознательно не публикую номер телефона, адрес, оценки и документы. Единственное фото на сайте — моё фото профиля: я добавила его сама, в нём нет данных о местоположении.",
+    en: "I deliberately do not publish my phone number, address, grades or documents. The only photo on this site is my profile picture, which I chose to add; it contains no location data."
   },
 
   /* ---------- footer ---------- */
