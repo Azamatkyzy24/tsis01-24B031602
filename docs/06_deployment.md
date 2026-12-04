@@ -41,6 +41,7 @@ part of, so `submission/04_Demo.txt` names the tag.
 | --- | --- |
 | Uploaded files in `htdocs` (File Manager) | `docs/evidence/manual/deploy_htdocs_files.png` |
 | Live site, Kazakh, desktop | `docs/evidence/manual/m04_hosted_kk_desktop.png` |
+| Live site on iPhone: English, Russian, project link | `docs/evidence/manual/t32_phone_*.png` |
 
 
 ## Checks on hosted site
@@ -49,7 +50,7 @@ part of, so `submission/04_Demo.txt` names the tag.
 | --- | --- | --- |
 | Site opens from the free subdomain on a laptop (Chrome, Windows), Kazakh version correct | PASS | T-30 |
 | Classmate on iPhone 15 (Safari): languages, menu, empty form, project link | PASS | T-31 |
-| Aidana's phone: HTTPS lock, KK/RU/EN, menu | PASS | T-32 |
+| Aidana's iPhone (Safari): KK/RU/EN, menu, Smart Campus link | PASS | T-32 |
 | Unknown URL `/abc` shows the site's own 404 page (`.htaccess` `ErrorDocument` works) | PASS | T-33 |
 | "Source code" link opens the public GitHub repository | PASS | T-29 follow-up |
 

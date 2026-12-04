@@ -153,7 +153,8 @@ copy of "Hi, I'm Aidana", and plain-language explanations of "cookie" and "local
 
     parts.append("<h1>7. AI workflow and agentic review (T7)</h1>" + md(DOCS / "05_ai_review.md"))
     parts.append("<h1>8. Deployment and launch (T8)</h1>" + md(DOCS / "06_deployment.md")
-                 + img("docs/evidence/manual/deploy_htdocs_files.png", "Files uploaded to htdocs"))
+                 + img("docs/evidence/manual/deploy_htdocs_files.png", "Files uploaded to htdocs")
+                 + img("docs/evidence/manual/t32_phone_ru_projects.png", "Deployed site on iPhone, Russian (T-32)"))
     parts.append("<h1>9. Reflection</h1>" + md(DOCS / "07_reflection.md"))
     parts.append("<h1>10. Supervision checkpoints</h1>" + md(DOCS / "08_checkpoints.md"))
     print_pdf("\n".join(parts), OUT / "01_Report.pdf")
