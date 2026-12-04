@@ -26,15 +26,15 @@
     },
     {
       "test_id": "T-04",
-      "result": "FAIL",
-      "actual": "Education in view=True; contains KBTU=True; high school filled=False",
+      "result": "PASS",
+      "actual": "Education in view=True; contains KBTU=True; high school filled=True",
       "evidence": "docs/evidence/tests/local_t04_education.png",
       "base": "http://localhost:8765"
     },
     {
       "test_id": "T-07",
       "result": "PASS",
-      "actual": "2 project links; all https + target=_blank + noopener=True",
+      "actual": "3 project links; all https + target=_blank + noopener=True",
       "evidence": "",
       "base": "http://localhost:8765"
     },
@@ -54,8 +54,8 @@
     },
     {
       "test_id": "T-10",
-      "result": "FAIL",
-      "actual": "navigation requested to mailto:TODO_EMAIL; subject='Message from the website: Test'; body contains message=True",
+      "result": "PASS",
+      "actual": "navigation requested to mailto:aid_azamatkyzy@kbtu.kz; subject='Message from the website: Test'; body contains message=True",
       "evidence": "docs/evidence/tests/local_t10_form_valid_en.png",
       "base": "http://localhost:8765"
     },
@@ -103,8 +103,8 @@
     },
     {
       "test_id": "T-17",
-      "result": "FAIL",
-      "actual": "104 keys; missing per language: none; empty/TODO values: 30; TODO in HTML: True; keys used but not defined: none",
+      "result": "PASS",
+      "actual": "115 keys; missing per language: none; empty/TODO values: 0; TODO in HTML: False; keys used but not defined: none",
       "evidence": "",
       "base": "http://localhost:8765"
     },
@@ -125,7 +125,7 @@
     {
       "test_id": "T-20",
       "result": "PASS",
-      "actual": "total size 58 KB in 4 files; load event after 29 ms",
+      "actual": "total size 67 KB in 4 files; load event after 45 ms",
       "evidence": "",
       "base": "http://localhost:8765"
     },
