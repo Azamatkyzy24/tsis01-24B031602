@@ -68,7 +68,7 @@
     }
   }
 
-  function apply(lang) {
+  function apply(lang, persist) {   // persist only when the visitor clicks a button (review R-04)
     if (SUPPORTED.indexOf(lang) === -1) lang = FALLBACK;
     current = lang;
     document.documentElement.setAttribute("lang", lang);
@@ -76,7 +76,7 @@
     translateAttributes();
     updateButtons();
     ContactForm.refreshErrors();
-    save(lang);
+    if (persist) save(lang);
   }
 
   /* ---------- MobileMenu ---------- */
@@ -202,7 +202,7 @@
   function start() {
     var buttons = document.querySelectorAll(".lang-switch button[data-lang]");
     for (var i = 0; i < buttons.length; i++) {
-      buttons[i].addEventListener("click", function () { apply(this.getAttribute("data-lang")); });
+      buttons[i].addEventListener("click", function () { apply(this.getAttribute("data-lang"), true); });
     }
     MobileMenu.init();
     ContactForm.init();
