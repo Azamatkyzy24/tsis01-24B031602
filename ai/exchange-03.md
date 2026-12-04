@@ -3,11 +3,11 @@ id: 3
 date: 2026-12-04
 tool: Claude (claude.ai, agent mode with file and shell tools)
 model: Claude Opus 5.5
-stage: debugging
+stage: testing
 ---
 ## Prompt summary
 
-Aidana reviewed the Kazakh and Russian versions in the live preview as a native speaker and
+Manual testing of the translations. Aidana reviewed the Kazakh and Russian versions in the live preview as a native speaker and
 reported five defects with screenshots: an unexplained technical term ("cookie", "localStorage"),
 a wrong fact (Russian level), an unnatural button label, a wrong verb form and a wrong
 translation of "при Посольстве" ("жанындағы").
@@ -39,7 +39,7 @@ It re-ran the checks (23 passed, 0 failed), republished the preview and replied:
 > 4. **Оценки:** теперь «Бағалар жарияланбаған».
 > 5. **Корейский:** теперь «Корея Республикасы Елшілігінің Корей білім беру орталығында корей тілін оқимын, қазір 3-деңгейдемін.» Русский вариант («при Посольстве») остался без изменений, там это обычная формулировка.
 >
-> Эти исправления — хорошее доказательство для отчёта: требование T5 говорит, что переводы должен проверить сам студент. Это записано как отдельный AI-обмен (этап debugging): 5 дефектов перевода, которые нашла ты и исправил ИИ. Если найдёшь ещё что-то в казахской или русской версии, присылай так же.
+> Эти исправления — хорошее доказательство для отчёта: требование T5 говорит, что переводы должен проверить сам студент. Это записано как отдельный AI-обмен (этап debugging) [later filed as stage: testing — manual translation test]: 5 дефектов перевода, которые нашла ты и исправил ИИ. Если найдёшь ещё что-то в казахской или русской версии, присылай так же.
 
 
 ## Follow-up prompt (same review, 2026-12-04 11:15)

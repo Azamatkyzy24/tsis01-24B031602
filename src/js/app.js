@@ -198,6 +198,25 @@
     setTimeout(function () { for (var k = 0; k < items.length; k++) items[k].classList.add("is-visible"); }, 2500);
   }
 
+  /* ---------- In-page links: show where the link went ----------
+     If the target is already on screen (e.g. Privacy from the footer) the page cannot
+     scroll, so the click looked like it did nothing. Highlight the target and move focus to it. */
+  function initInPageLinks() {
+    document.addEventListener("click", function (e) {
+      var link = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!link) return;
+      var id = link.getAttribute("href").slice(1);
+      var target = id && document.getElementById(id);
+      if (!target || target.id === "main") return;
+      if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+      target.classList.remove("flash");
+      void target.offsetWidth;              // restart the animation on repeated clicks
+      target.classList.add("flash");
+      setTimeout(function () { target.classList.remove("flash"); }, 1600);
+    });
+  }
+
   /* ---------- start ---------- */
   function start() {
     var buttons = document.querySelectorAll(".lang-switch button[data-lang]");
@@ -205,6 +224,7 @@
       buttons[i].addEventListener("click", function () { apply(this.getAttribute("data-lang"), true); });
     }
     MobileMenu.init();
+    initInPageLinks();
     ContactForm.init();
     apply(detectInitial());
     initReveal();

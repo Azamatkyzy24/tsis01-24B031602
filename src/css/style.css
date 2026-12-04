@@ -256,6 +256,17 @@ main:focus { outline: none; }
 }
 .site-footer p { margin: 0.2rem 0; }
 
+/* target highlight after an in-page link is clicked (see initInPageLinks) */
+section:focus { outline: none; }
+.flash { animation: flash 1.6s ease-out; }
+@keyframes flash {
+  0%, 40% { box-shadow: 0 0 0 4px var(--gold); }
+  100%    { box-shadow: 0 0 0 4px transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flash { animation: none; box-shadow: 0 0 0 4px var(--gold); }
+}
+
 /* 404 */
 .notfound { text-align: center; padding: 4rem 0; }
 .notfound .code { font-family: var(--font-head); font-size: 5rem; color: var(--accent); margin: 0; }

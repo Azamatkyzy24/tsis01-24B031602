@@ -280,6 +280,18 @@ def run():
                f"total size {kb:.0f} KB in {perf['files']} files; load event after {perf['load']} ms")
         ctx2.close()
 
+        # T-26: in-page link to a section already on screen gives visible feedback (defect found by Aidana)
+        page.goto(BASE + "/?lang=en", wait_until="networkidle")
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        page.wait_for_timeout(300)
+        page.click('.site-footer a[href="#privacy"]')
+        page.wait_for_timeout(200)
+        flashed = page.evaluate("document.getElementById('privacy').classList.contains('flash')")
+        focused = page.evaluate("document.activeElement.id")
+        record("T-26", flashed and focused == "privacy",
+               f"footer Privacy link at page bottom: section highlighted={flashed}; focus moved to #{focused}",
+               shot(page, "t26_privacy_highlight"))
+
         # T-21 / AC-04: 375 px — no horizontal scroll in any language; menu and language buttons visible
         mob = browser.new_context(viewport={"width": 375, "height": 740}, is_mobile=True, has_touch=True, reduced_motion="reduce")
         mp = mob.new_page()

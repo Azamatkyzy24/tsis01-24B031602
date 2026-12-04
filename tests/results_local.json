@@ -125,8 +125,15 @@
     {
       "test_id": "T-20",
       "result": "PASS",
-      "actual": "total size 67 KB in 4 files; load event after 34 ms",
+      "actual": "total size 68 KB in 4 files; load event after 38 ms",
       "evidence": "",
+      "base": "http://localhost:8765"
+    },
+    {
+      "test_id": "T-26",
+      "result": "PASS",
+      "actual": "footer Privacy link at page bottom: section highlighted=True; focus moved to #privacy",
+      "evidence": "docs/evidence/tests/local_t26_privacy_highlight.png",
       "base": "http://localhost:8765"
     },
     {
