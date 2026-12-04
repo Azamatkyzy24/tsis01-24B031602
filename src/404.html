@@ -18,11 +18,28 @@
         <span class="brand-mark" aria-hidden="true">AA</span>
         <span class="brand-name" data-i18n="intro.name">Aidana Azamatkyzy</span>
       </a>
+      <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Main navigation">
+        <ul>
+          <li><a href="/#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="/#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="/#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="/#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="/#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="/#contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="/#privacy" data-i18n="nav.privacy">Privacy</a></li>
+        </ul>
+      </nav>
+
       <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.language" aria-label="Language">
-        <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false" lang="kk" title="Қазақша">KK</button>
-        <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false" lang="ru" title="Русский">RU</button>
-        <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button>
+        <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false" lang="kk" aria-label="KK — Қазақша">KK</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false" lang="ru" aria-label="RU — Русский">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true" lang="en" aria-label="EN — English">EN</button>
       </div>
+
+      <button type="button" class="menu-button" data-testid="menu" aria-controls="site-nav" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
     </div>
   </header>
   <main id="main" tabindex="-1">

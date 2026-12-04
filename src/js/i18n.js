@@ -1,5 +1,5 @@
 /* Translation dictionary — the only place where site texts live (NFR-06).
-   Every key must exist in kk, ru and en. Checked by tests/check_i18n.py.
+   Every key must exist in kk, ru and en. Checked by check T-17 in tests/run_checks.py.
    Plain text only: values are inserted with textContent. */
 window.I18N = {
   kk: {
@@ -17,6 +17,7 @@ window.I18N = {
     "nav.projects": "Жобалар",
     "nav.plans": "Жоспарлар",
     "nav.contact": "Байланыс",
+    "nav.privacy": "Құпиялылық",
 
     "intro.name": "Айдана Азаматқызы",
     "intro.avatarAlt": "AA бас әріптері бар аватар",
@@ -130,6 +131,7 @@ window.I18N = {
     "nav.projects": "Проекты",
     "nav.plans": "Планы",
     "nav.contact": "Контакты",
+    "nav.privacy": "Конфиденциальность",
 
     "intro.name": "Айдана Азаматкызы",
     "intro.avatarAlt": "Аватар с инициалами AA",
@@ -243,6 +245,7 @@ window.I18N = {
     "nav.projects": "Projects",
     "nav.plans": "Plans",
     "nav.contact": "Contact",
+    "nav.privacy": "Privacy",
 
     "intro.name": "Aidana Azamatkyzy",
     "intro.avatarAlt": "Avatar with the initials AA",
