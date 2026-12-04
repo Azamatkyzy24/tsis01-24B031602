@@ -8,10 +8,10 @@ Only tests that were really executed are listed. IDs T-05 and T-06 were never us
 
 | AC | Criterion (short) | Tests | Result |
 | --- | --- | --- | --- |
-| AC-01 | RU switch, `<html lang="ru">` | T-01, T-03, T-30 | PASS |
-| AC-02 | KK switch, Kazakh letters, `lang="kk"` | T-02, T-27, T-28, T-30 | PASS after fixes (T-27, T-28 found 6 translation defects) |
+| AC-01 | RU switch, `<html lang="ru">` | T-01, T-03, T-30, T-35, T-37 | PASS |
+| AC-02 | KK switch, Kazakh letters, `lang="kk"` | T-02, T-27, T-28, T-30, T-34, T-36 | PASS after fixes (T-27, T-28, T-34 found translation defects) |
 | AC-03 | Education link shows KBTU, major, school | T-04 | PASS (failed first: placeholder) |
-| AC-04 | 375 px: no horizontal scroll, menu + language buttons visible | T-21, T-31 | PASS |
+| AC-04 | 375 px: no horizontal scroll, menu + language buttons visible | T-21, T-31, T-38 | PASS |
 | AC-05 | 375 px: menu → Projects, menu closes | T-22, T-32 | PASS |
 | AC-06 | Project links open HTTPS pages in a new tab | T-07 | PASS |
 | AC-07 | Empty/invalid form → translated message, nothing sent | T-08, T-09 | PASS |
@@ -21,7 +21,9 @@ Only tests that were really executed are listed. IDs T-05 and T-06 were never us
 | AC-11 | Keyboard: skip link first, visible focus | T-13 | PASS |
 | AC-12 | Every image has alt text / accessible name | T-14, T-15 | PASS (T-15 failed once after review R-07) |
 
-Deployed-site tests: T-30 … T-33 (laptop, two phones, 404).
+Deployed-site tests: T-30 … T-33 (first launch: laptop, two phones, 404) and T-35 … T-40 (after the redesign:
+KK, RU and EN on the laptop, my iPhone, 404, file sizes). `tests/run_checks.py` was not run against the live URL,
+because Python and Node are not set up on my laptop; T-40 checks instead that the live files are the same as `src/`.
 
 Extra tests without an AC: grader markers (T-16), translation completeness (T-17, T-25),
 security scan (T-18), links and 404 (T-19), performance (T-20), console errors (T-23),
@@ -64,6 +66,11 @@ the build environment. Other browsers are covered by manual testing.
 | T-32 | Me | Deployed site on my own phone: HTTPS, KK/RU/EN, menu | PASS |
 | T-33 | Me | Deployed `/abc` shows the site's own 404 page | PASS |
 | T-35 | Me | Deployed site **after the redesign** on laptop (Chrome, dark mode, EN): pastel design, photo, titles | PASS |
+| T-36 | Me | After the redesign, laptop, **KK**: personal titles and menu labels live (brand name shortened with …) | PASS |
+| T-37 | Me | After the redesign, laptop, **RU** | PASS |
+| T-38 | Me | After the redesign, **my iPhone** (EN, light mode): design, photo, buttons, no horizontal scroll | PASS |
+| T-39 | Me | After the redesign, unknown URL shows the new-style 404 page | PASS |
+| T-40 | Me | File sizes in `htdocs` match `src/` (incl. `fonts/`, `img/`) | PASS |
 
 The test with another person (T-31) was short and informal: Classmate A. reported the result to me and
 confirmed it in writing ("все работает", screenshot with her name blurred). It also covers Safari/WebKit, which could not be automated.

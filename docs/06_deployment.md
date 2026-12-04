@@ -56,6 +56,10 @@ part of, so `submission/04_Demo.txt` names the tag.
 | Unknown URL `/abc` shows the site's own 404 page (`.htaccess` `ErrorDocument` works) | PASS | T-33 |
 | "Source code" link opens the public GitHub repository | PASS | T-29 follow-up |
 | After the redesign: pastel design, profile photo and new texts live (laptop, Chrome, dark mode) | PASS | T-35 |
+| After the redesign: Kazakh titles and menu, Russian version (laptop) | PASS | T-36, T-37 |
+| After the redesign: my iPhone (EN, light mode) | PASS | T-38 |
+| After the redesign: own 404 page in the new style | PASS | T-39 |
+| Live files in `htdocs` have the same sizes as `src/`, including `fonts/` and `img/` | PASS | T-40 |
 
 ## Redeploy after the redesign
 
@@ -87,4 +91,4 @@ files (`index.html`, `404.html`, `js/i18n.js`) one by one. Result checked in T-3
 - A new free subdomain can take some time before it resolves everywhere.
 - The automated checks could not be run from the AI assistant's environment against the live site, because its
   network only allows package registries and GitHub. The deployed site was therefore checked by hand
-  (T-30 … T-33). `tests/run_checks.py` can be run against the live URL from any laptop with Python and Node.
+  (T-30 … T-33, T-35 … T-40). `tests/run_checks.py` can be run against the live URL from any laptop with Python and Node.

@@ -156,6 +156,8 @@ copy of "Hi, I'm Aidana", and plain-language explanations of "cookie" and "local
     parts.append("<h1>8. Deployment and launch (T8)</h1>" + md(DOCS / "06_deployment.md")
                  + img("docs/evidence/manual/deploy_htdocs_files.png", "Files uploaded to htdocs (taken before the placeholder files index2.html and the note file were deleted)")
                  + img("docs/evidence/manual/t35_hosted_redesign_laptop_en_dark.png", "Deployed site after the redesign, laptop, dark mode (T-35)")
+                 + img("docs/evidence/manual/t36_hosted_kk_titles.png", "Live site after the redesign, Kazakh titles (T-36)")
+                 + img("docs/evidence/manual/t38_hosted_phone_en_intro.png", "Live site after the redesign on my iPhone (T-38)")
                  + img("docs/evidence/manual/t31_classmate_iphone_ru_projects.png", "Deployed site on my classmate's iPhone 15, Russian (T-31)"))
     parts.append("<h1>9. Reflection</h1>" + md(DOCS / "07_reflection.md"))
     parts.append("<h1>10. Supervision checkpoints</h1>" + md(DOCS / "08_checkpoints.md"))
