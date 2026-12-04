@@ -8,7 +8,7 @@ review → launch.
 
 - **Name:** Azamatkyzy Aidana
 - **Student ID:** 24B031602
-- **Group:** TODO_GROUP
+- **Group:** Software Engineering practice, Tuesday 13:00–16:00
 - **Programme:** Information Systems, Kazakh-British Technical University (KBTU)
 - **Course:** Software Engineering, TSIS #01
 

@@ -10,10 +10,10 @@ Every text exists in all three languages in `src/js/i18n.js` (one key, three val
 | intro | Name, role, short introduction | ✓ | ✓ | ✓ | Written by Aidana, drafted with AI, reviewed by Aidana | Aidana |
 | education | KBTU, Information Systems, expected 2028, previous school | ✓ | ✓ | ✓ | Aidana | Aidana |
 | subjects | Completed subjects with short descriptions | ✓ | ✓ | ✓ | KBTU curriculum, descriptions by Aidana | Aidana |
-| activities | Korean course, Java course, testing course, sport, reading | ✓ | ✓ | ✓ | Aidana | Aidana |
-| projects | Course projects with public links only | ✓ | ✓ | ✓ | Aidana's public GitHub | Aidana |
+| activities | Achievements (EPAM x TechOrda grant, OOP final project as team leader, Stepik courses) and hobbies (Korean, gym, reading) | ✓ | ✓ | ✓ | Aidana | Aidana |
+| projects | Smart Campus, GymFlow, ML project, Academic Mobility Portal, this site; links only to public repositories | ✓ | ✓ | ✓ | Aidana's public GitHub | Aidana |
 | plans | Study and career plans | ✓ | ✓ | ✓ | Aidana | Aidana |
-| contact | E-mail link and client-side form | ✓ | ✓ | ✓ | Aidana | Aidana |
+| contact | University e-mail, LinkedIn link and client-side form | ✓ | ✓ | ✓ | Aidana | Aidana |
 | privacy | Short privacy statement | ✓ | ✓ | ✓ | Written for this site | Aidana |
 | metadata | `<title>`, description, nav labels, buttons, validation messages | ✓ | ✓ | ✓ | Written for this site | Aidana |
 | Avatar | Initials "AA" drawn in CSS, no photo | — | — | — | Own work | Aidana |
@@ -31,13 +31,16 @@ See [LICENSES.md](../LICENSES.md).
 | University, major, year of study, expected graduation | Public | Core content |
 | Previous high school name and city | Public | Required by the brief; no class or graduation details |
 | Completed subjects (names only) | Public | Required; **grades omitted** |
+| Course and project scores (e.g. Stepik %, OOP project points) | Omitted | Scores are a form of grades; achievements are stated without them |
+| EPAM x TechOrda grant, Stepik courses, OOP team-leader role | Public | Real achievements stated by Aidana |
 | GPA and grades | Omitted | Brief forbids grades |
 | Student ID | Not shown as text on the site | Private identifier; it appears only inside the repository URL (`tsis01-24B031602`) because the course requires that name (review R-11) |
 | Languages spoken | Public | Relevant to skills |
-| Courses outside KBTU (Korean, Java, testing) | Public | Achievements; no group numbers or exam dates |
+| Courses outside KBTU (Korean, Java, Stepik) | Public | No group numbers, exam dates or schedule |
 | Public GitHub projects | Public | Already public; link only to public repositories |
-| Group-project classmates' names | Omitted | No written permission collected; described as "team of N" |
-| E-mail address | Public | Only contact channel |
+| Group-project classmates' names | Omitted | Aidana chose not to name them; described as "team of three / five". The Academic Mobility Portal link points to a public repository owned by a teammate, which already shows the members' names there |
+| University e-mail (aid_azamatkyzy@kbtu.kz) | Public | Professional contact; not a personal mailbox |
+| LinkedIn profile | Public | Professional profile, managed by Aidana |
 | Phone number | Omitted | Brief forbids it |
 | Home address, exact district | Omitted | Brief forbids it; only "Almaty" is shown |
 | Daily schedule, gym times | Omitted | Would show where Aidana is at a given time |
@@ -48,7 +51,8 @@ See [LICENSES.md](../LICENSES.md).
 ## Permissions
 
 No information or photograph about another person is published. Group projects are described
-without classmates' names, so no permission was needed. If a name is added later, written
+without classmates' names. The Academic Mobility Portal entry links to a public repository owned by
+a teammate; it is already public and the link adds no new data, but Aidana tells the team before launch. If a name is added later, written
 permission (for example a chat message) will be saved before publishing.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
@@ -65,6 +69,8 @@ permission (for example a chat message) will be saved before publishing.
 ## Contact method
 
 A `mailto:` link and a small form. The form checks the fields in the browser, then opens the
-visitor's own e-mail program with the subject and message already filled in. The site has no
+visitor's own e-mail program with the subject and message already filled in.
+The university address `aid_azamatkyzy@kbtu.kz` and a LinkedIn link are shown; a personal
+mailbox is not. The site has no
 server code, so it stores nothing and needs no SMTP password. The visitor sees only the
 e-mail address. No phone number or social accounts with private content are shown.
