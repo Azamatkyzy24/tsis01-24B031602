@@ -1,13 +1,60 @@
 # Agent instructions
 
+Instructions for any AI coding agent (and any human) working on this repository.
+Read this file, `docs/requirements.csv` and `docs/03_design.md` before changing code.
+
 ## Scope
+
+- A static, trilingual (kk / ru / en) personal website of Aidana Azamatkyzy, hosted on InfinityFree over HTTPS.
+- Everything published lives in `src/` and is uploaded as-is to `htdocs/`.
+- In scope: the eight content blocks, language switching, mobile menu, client-side contact form, 404 page.
+- Out of scope: login, databases, server code (PHP), analytics, cookies, third-party scripts, CDNs, fonts or images from other sites.
 
 ## Commands
 
+```bash
+# run the site locally
+python3 -m http.server 8765 --directory src          # open http://localhost:8765
+
+# one-time setup for the checks
+pip install playwright && python3 -m playwright install chromium
+cd tests && npm install && cd ..                      # downloads axe-core
+
+# run all automated checks (local or hosted)
+python3 tests/run_checks.py http://localhost:8765
+python3 tests/run_checks.py https://<subdomain>.free.nf
+
+# render the diagrams
+npx -p @mermaid-js/mermaid-cli mmdc -i docs/diagrams/sitemap.mmd -o docs/diagrams/rendered/sitemap.png
+```
+
+There is no build step. Do not add one.
+
 ## Conventions
+
+- **Texts**: every visible text, `title`, `alt`, `aria-label`, placeholder and validation message
+  is a key in `src/js/i18n.js` and must exist in **all three** languages. Mark elements with
+  `data-i18n="key"` or `data-i18n-attr="attr:key"`. Key names: `section.item` (e.g. `projects.p1d`).
+- **English fallback**: `index.html` keeps the English text inside each element so the page works without JavaScript.
+- **Safety**: insert texts with `textContent` / `setAttribute`, never `innerHTML`. No inline `on*=` handlers, no inline `<script>`.
+- **Grader markers** must not be renamed: `data-testid="lang-kk|lang-ru|lang-en|menu"` and
+  `data-section="intro|education|subjects|activities|projects|plans|contact|privacy"`.
+- **CSS**: colours, radius and spacing only through the custom properties in `:root`; mobile breakpoint 899 px, small phones 560 px.
+- **Accessibility**: semantic landmarks, headings in order, touch targets ≥ 44 px, visible `:focus-visible`, respect `prefers-reduced-motion`.
+- **Links**: only `https://`; external links get `target="_blank" rel="noopener noreferrer"` and a translated "opens in a new tab" hint.
+- **Privacy**: never add a phone number, address, grades, student documents, private photos or names of other people without written permission.
+- **Commits**: small, meaningful, prefixed `feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`.
+- **Facts**: do not invent achievements, dates or skills. If a fact is unknown, ask the owner.
 
 ## Acceptance criteria
 
+A change is done when:
+
+1. `python3 tests/run_checks.py http://localhost:8765` shows **0 failed** checks.
+2. All acceptance criteria AC-01 … AC-12 in `docs/requirements.csv` still pass (`docs/tests.csv`).
+3. The page has no horizontal scroll at 375 px in kk, ru and en.
+4. New or changed texts were reviewed by Aidana in Kazakh and Russian.
+5. `git grep -nE "password|token|api[_-]?key|secret"` finds nothing sensitive.
 
 - Public repository: no secrets or private data.
 - All hosting platforms, URLs and assets use HTTPS.
