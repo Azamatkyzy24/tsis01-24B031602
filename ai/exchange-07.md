@@ -7,7 +7,7 @@ stage: implementation
 ---
 ## Prompt summary
 
-After launch, Aidana asked for a visual redesign: pastel, bright and creative, "like it was made by a very
+After launch, I asked for a visual redesign: pastel, bright and creative, "like it was made by a very
 creative girl". Only the look was to change; content, structure and the grader markers stayed the same.
 
 ## Exact prompt
@@ -42,14 +42,14 @@ the presentation. Its reply:
 
 ## Follow-up prompt (2026-12-04 16:51)
 
-Attachments: a selfie of Aidana and a screenshot of the "AA" avatar in dark mode.
+Attachments: a selfie of me and a screenshot of the "AA" avatar in dark mode.
 
 ```text
 осы фотомды қойсақ қалай профильге  или болмай ма
 ```
 
-Response: the assistant answered that a profile photo is allowed because it is her own choice and the photo
-shows only her face. Before adding it, it checked the file for metadata (none) and re-saved it as a new 480 × 480
+Response: the assistant answered that a profile photo is allowed because it is my own choice and the photo
+shows only my face. Before adding it, it checked the file for metadata (none) and re-saved it as a new 480 × 480
 JPEG (46 KB), cropped square, so no GPS or camera data can leak. It replaced the initials avatar with
 `<img src="img/aidana.jpg" alt="…">` inside the same blob frame with sparkles, added the alt text in kk/ru/en
 («Айдана Азаматқызының фотосуреті», «Фотография Айданы Азаматкызы», "Photo of Aidana Azamatkyzy"), and bumped the

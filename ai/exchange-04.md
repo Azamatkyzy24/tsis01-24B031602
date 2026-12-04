@@ -7,7 +7,7 @@ stage: debugging
 ---
 ## Prompt summary
 
-While clicking through the live preview, Aidana reported two problems in the footer: "Source code"
+While clicking through the live preview, I reported two problems in the footer: "Source code"
 opens a GitHub 404 page, and "Privacy" does nothing.
 
 ## Exact prompt

@@ -7,8 +7,8 @@ stage: implementation
 ---
 ## Prompt summary
 
-Aidana answered the nine content questions from exchange 01 and attached a screenshot of the
-public GitHub repository of her Web Development team project (Academic Mobility Portal). The
+I answered the nine content questions from exchange 01 and attached a screenshot of the
+public GitHub repository of my Web Development team project (Academic Mobility Portal). The
 assistant replaced every placeholder with these facts in all three languages.
 
 ## Exact prompt
@@ -56,11 +56,11 @@ mobile). Its reply:
 
 ## Problems found
 
-- The assistant first planned to list the EPAM course under hobbies. Aidana's answer showed it is a
+- The assistant first planned to list the EPAM course under hobbies. My answer showed it is a
   won grant, so it was moved to achievements.
-- The scores "93%" and "100% points" were not published, because the brief forbids grades. This was flagged to Aidana for her decision.
+- The scores "93%" and "100% points" were not published, because the brief forbids grades. This was flagged to me for my decision.
 - "Group: Tuesday 13:00-16:00" is a practice time slot, not a group code. This was flagged for confirmation.
-- Kazakh and Russian texts were written by the AI. They must be reviewed by Aidana (a native speaker); see exchange notes in later commits.
+- Kazakh and Russian texts were written by the AI. They must be reviewed by me (a native speaker); see exchange notes in later commits.
 - After the update, the Education card stretched to the height of the Subjects card and left a large empty area.
   Fixed with `align-items: start` on the grid.
 
@@ -70,7 +70,7 @@ Commits `28c7666` (content), `4ac5027` (docs), `70ce650` (test results).
 
 ## Verification sources
 
-- Aidana's own answers (this prompt) and the public README of `yu1op-pro/WebProject` (screenshot).
+- My own answers (this prompt) and the public README of `yu1op-pro/WebProject` (screenshot).
 - `python3 tests/run_checks.py http://localhost:8765`: 23 passed, 0 failed (T-17 confirms no
   TODO left and all 115 keys exist in three languages; T-25 confirms the HTML fallback equals English).
 - Width check at 320–1280 px in all languages: no horizontal overflow.

@@ -68,7 +68,7 @@ not repeated here.
 
 ## Output used
 
-- The split of work (what AI does, what Aidana must do herself) and the nine content questions.
+- The split of work (what AI does, what I must do myself) and the nine content questions.
 - `docs/requirements.csv` and `docs/01_requirements.md` (T1), `docs/02_content_privacy.md` (T2),
   `docs/03_design.md` and `docs/diagrams/*` (T3), the first version of `src/` (T4/T5),
   `tests/run_checks.py` (T6).
@@ -82,7 +82,7 @@ not repeated here.
 
 ## Changes made
 
-The placeholders stay until Aidana answers the questions. Her answers and the content update are in exchange 02.
+The placeholders stay until I answer the questions. My answers and the content update are in exchange 02.
 
 ## Verification sources
 

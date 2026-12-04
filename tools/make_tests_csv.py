@@ -29,14 +29,14 @@ SPEC = {
  "T-26": ("", "navigation", "Scroll to bottom, click footer Privacy", "Privacy section highlighted and focused"),
 }
 FIX = {
- "T-04": "First run FAILED: high school was a TODO placeholder; filled with Aidana's facts (commit 28c7666)",
+ "T-04": "First run FAILED: high school was a TODO placeholder; filled with my facts (commit 28c7666)",
  "T-10": "First run FAILED: e-mail placeholder; real address added (commit 28c7666)",
  "T-17": "First run FAILED: 30 TODO values; real content added (commit 28c7666)",
  "T-15": "FAILED after review R-07 (label-content-name-mismatch); aria-label changed to 'KK — Қазақша' (commit e30e5e0). FAILED after the redesign when 375 px was added (brand link without a name on phones); fixed with a visually-hidden name (exchange 07)",
  "T-12": "Made stricter after review R-04: ?lang= no longer saved (commit 5096ddf)",
  "T-24": "Added after review R-01: form leaked message into URL without JS; form now hidden (commit e30e5e0)",
  "T-25": "Added after review R-03: HTML fallback had drifted from English (commits e30e5e0, b1dc6b5)",
- "T-26": "Added after defect found by Aidana: footer Privacy link gave no feedback (commit 4da1e69)",
+ "T-26": "Added after defect found by me: footer Privacy link gave no feedback (commit 4da1e69)",
 }
 rows = []
 for tag in ("local", "hosted"):

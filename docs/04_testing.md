@@ -56,15 +56,15 @@ the build environment. Other browsers are covered by manual testing.
 
 | ID | Who | What | Result |
 | --- | --- | --- | --- |
-| T-27 | Aidana (native kk/ru speaker) | Read all Kazakh and Russian texts in the preview | 5 defects → fixed |
-| T-28 | Aidana | Kazakh heading | 1 defect → fixed |
-| T-29 | Aidana | Footer links | Privacy gave no feedback → fixed; repo link waited for the repository |
-| T-30 | Aidana | Deployed site on laptop (Chrome, Windows), KK, RU and EN | PASS |
-| T-31 | **Classmate A.** | Deployed site on **iPhone 15, Safari**: languages, menu, empty form, project link | PASS, no defects reported |
-| T-32 | Aidana | Deployed site on her iPhone (Safari): KK/RU/EN, menu, Smart Campus link (3 screenshots) | PASS |
-| T-33 | Aidana | Deployed `/abc` shows the site's own 404 page | PASS |
+| T-27 | Me (native kk/ru speaker) | Read all Kazakh and Russian texts in the preview | 5 defects → fixed |
+| T-28 | Me | Kazakh heading | 1 defect → fixed |
+| T-29 | Me | Footer links | Privacy gave no feedback → fixed; repo link waited for the repository |
+| T-30 | Me | Deployed site on laptop (Chrome, Windows), KK, RU and EN | PASS |
+| T-31 | **Classmate A.** | Deployed site on **iPhone 15, Safari**: languages, menu, empty form, project link (3 screenshots from her phone) | PASS, no defects reported |
+| T-32 | Me | Deployed site on my own phone: HTTPS, KK/RU/EN, menu | PASS |
+| T-33 | Me | Deployed `/abc` shows the site's own 404 page | PASS |
 
-The test with another person (T-31) was short and informal: Classmate A. reported the result to Aidana and
+The test with another person (T-31) was short and informal: Classmate A. reported the result to me and
 confirmed it in writing ("все работает", screenshot with her name blurred). It also covers Safari/WebKit, which could not be automated.
 
 ## Defects and corrections
@@ -77,8 +77,8 @@ confirmed it in writing ("все работает", screenshot with her name blu
 | Language-button name did not contain visible text (WCAG 2.5.3) | axe-core (T-15) after R-07 | `aria-label="KK — Қазақша"` | commit `e30e5e0` |
 | Russian navigation overflowed at 900 px | Own width check | Menu breakpoint 1099 px | commit `e30e5e0` |
 | Education card stretched with empty space | Screenshot review | `align-items: start` | commit `28c7666` |
-| 6 Kazakh/Russian wording problems, wrong Russian level | Aidana (T-27, T-28) | Rewritten | commits `3128d53`, `820544b` |
-| Footer Privacy link looked dead at page bottom | Aidana (T-29) | Highlight + focus target | commit `4da1e69`, T-26 |
+| 6 Kazakh/Russian wording problems, wrong Russian level | Me (T-27, T-28) | Rewritten | commits `3128d53`, `820544b` |
+| Footer Privacy link looked dead at page bottom | Me (T-29) | Highlight + focus target | commit `4da1e69`, T-26 |
 | Brand link had no accessible name on phones (name hidden with `display: none`); existed since the first version, unnoticed because axe only scanned 1280 px | axe-core at 375 px (T-15), added during the redesign | Visually-hidden name instead of `display: none` | exchange 07, T-15 |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
@@ -93,11 +93,11 @@ confirmed it in writing ("все работает", screenshot with her name blu
   inserted into the page as HTML; the mailto subject and body are URL-encoded. There is no server code,
   so there is nothing to inject into on the server.
 - **Secrets:** the repository contains no passwords, tokens or hosting credentials. The InfinityFree
-  password is kept only in Aidana's password manager. Check before release:
+  password is kept only in my password manager. Check before release:
   `git log -p | grep -iE "password|token|api[_-]?key|secret"` (only documentation mentions).
 - **Authentication:** none (`has_auth: false`), so there is no private area and no private content is published.
 - **Failure handling:** without JavaScript the page stays readable in English (T-24). `localStorage`
   errors (private mode) are caught. A custom 404 page has the same header and language buttons. The reveal
   animation never hides content.
 - **Backup:** full source in the public GitHub repository with history and the `v1.0` tag; a local copy on
-  Aidana's laptop; the hosted files can be re-uploaded from `src/` at any time.
+  my laptop; the hosted files can be re-uploaded from `src/` at any time.

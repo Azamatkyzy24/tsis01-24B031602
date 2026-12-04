@@ -63,7 +63,7 @@ A change is done when:
 1. `python3 tools/sync_fallback.py --check` reports no problems and `python3 tests/run_checks.py http://localhost:8765` shows **0 failed** checks.
 2. All acceptance criteria AC-01 … AC-12 in `docs/requirements.csv` still pass (`docs/tests.csv`).
 3. The page has no horizontal scroll at 375 px in kk, ru and en.
-4. New or changed texts were reviewed by Aidana in Kazakh and Russian.
+4. New or changed texts were reviewed by me in Kazakh and Russian.
 5. `git grep -nE "password|token|api[_-]?key|secret"` finds nothing sensitive.
 
 - Public repository: no secrets or private data.

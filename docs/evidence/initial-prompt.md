@@ -22,5 +22,5 @@ were written before any code. The context the assistant used is listed in `ai/ex
 was generated, with screenshots `first-output_desktop_en.png` (1280 px, English) and
 `first-output_mobile_kk.png` (375 px, Kazakh). The version was usable: all eight sections, three
 languages, mobile menu and form validation worked. It still had TODO markers where personal facts
-had not yet been confirmed by Aidana (high school, completed subjects, e-mail). These were filled
+had not yet been confirmed by me (high school, completed subjects, e-mail). These were filled
 in later and are not invented.

@@ -7,7 +7,7 @@ stage: testing
 ---
 ## Prompt summary
 
-Manual testing of the translations. Aidana reviewed the Kazakh and Russian versions in the live preview as a native speaker and
+Manual testing of the translations. I reviewed the Kazakh and Russian versions in the live preview as a native speaker and
 reported five defects with screenshots: an unexplained technical term ("cookie", "localStorage"),
 a wrong fact (Russian level), an unnatural button label, a wrong verb form and a wrong
 translation of "при Посольстве" ("жанындағы").
@@ -76,14 +76,14 @@ Response: the assistant changed four Kazakh keys in `src/js/i18n.js` (`education
 Problem found: the AI titles were impersonal ("Білімі" = "his/her education") on a page written in the
 first person; the owner made them personal. Recorded as manual test T-34.
 
-Aidana answered the question (16:49): «иә, оларды да өзгерту керек». The assistant changed the Kazakh navigation
+I answered the question (16:49): «иә, оларды да өзгерту керек». The assistant changed the Kazakh navigation
 labels `nav.education` «Білімім», `nav.projects` «Жобаларым» and `nav.activities` «Жетістіктерім» (shortest
 form of the new section title), bumped the version to `?v=20261204d`, checked that the longer labels do not
 overflow the header at 320–1280 px, and re-ran the checks (24 passed).
 
 ## Note on the stage
 
-The reply calls this a debugging exchange. It was later filed as **testing**, because it records Aidana's
+The reply calls this a debugging exchange. It was later filed as **testing**, because it records my
 manual test of the translations; exchange 04 is the debugging exchange.
 
 ## Output used
@@ -105,6 +105,6 @@ All five corrections (commit after this file, "fix: translation defects found in
 
 ## Verification sources
 
-- Aidana's native-speaker review (this prompt).
+- My native-speaker review (this prompt).
 - `python3 tests/run_checks.py http://localhost:8765`: 23 passed (T-11 still finds "cookie" and
   "localStorage" in all languages; T-25 confirms the HTML fallback equals English).

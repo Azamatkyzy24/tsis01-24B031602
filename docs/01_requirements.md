@@ -16,7 +16,7 @@ Written before any code was generated.
 1. Read the site in Kazakh, Russian or English and switch at any moment (FR-01).
 2. Find education and subjects quickly (FR-03, FR-04).
 3. See real projects and skills (FR-06).
-4. Contact the owner without seeing private data (FR-08, NFR-03).
+4. Contact me without seeing private data (FR-08, NFR-03).
 5. Use the site comfortably on a phone (FR-11, NFR-01).
 
 ## Scope
@@ -38,9 +38,9 @@ a client-side contact form and launch on InfinityFree over HTTPS.
 
 | ID | Risk | Likelihood | Impact | Mitigation |
 | --- | --- | --- | --- | --- |
-| RK-01 | Machine-like or wrong Kazakh/Russian translation | Medium | High | Owner (native kk/ru speaker) reviews every string |
+| RK-01 | Machine-like or wrong Kazakh/Russian translation | Medium | High | I (a native kk/ru speaker) review every string |
 | RK-02 | Oversharing personal data | Medium | High | Classification table in 02_content_privacy.md |
-| RK-03 | AI invents achievements or facts | Medium | High | Every claim checked against owner's answers; fabricated text removed |
+| RK-03 | AI invents achievements or facts | Medium | High | Every claim checked against my own answers; fabricated text removed |
 | RK-04 | InfinityFree HTTPS or caching problems at launch | Medium | Medium | Deploy early, test the public URL, keep a local copy |
 | RK-05 | Layout breaks on small screens | Low | Medium | Automated 375 px overflow test |
 | RK-06 | Deadline pressure | High | Medium | Two short iterations, must-haves first |
@@ -80,4 +80,4 @@ completed on 4 December, as the commit dates show.
   became a client-side form that opens the visitor's own e-mail client. It also stores no data.
 - FR-10 (remember language) moved from iteration 1 to 2 because the switcher had to work first.
 - No teacher checkpoint took place before submission (see [08_checkpoints.md](08_checkpoints.md)); changes in
-  iteration 2 came from the agentic review, the automated tests and Aidana's own manual review.
+  iteration 2 came from the agentic review, the automated tests and my own manual review.

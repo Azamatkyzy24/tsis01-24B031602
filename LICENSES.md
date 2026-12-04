@@ -2,7 +2,7 @@
 
 No photographs, icon packs, CSS frameworks or JavaScript libraries are included in the
 published website (`src/`). Two open-licence fonts are included (below). Everything listed below as "own work" was written for this project
-by Aidana Azamatkyzy with an AI coding assistant (Claude, Anthropic) and reviewed by her. The AI exchanges are in `ai/`.
+by me (Aidana Azamatkyzy) with an AI coding assistant (Claude, Anthropic) and reviewed by me. The AI exchanges are in `ai/`.
 
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ by Aidana Azamatkyzy with an AI coding assistant (Claude, Anthropic) and reviewe
 | `src/css/style.css` | Own work | Aidana Azamatkyzy | All rights reserved |
 | `src/js/app.js`, `src/js/i18n.js` | Own work | Aidana Azamatkyzy | All rights reserved |
 | Site texts in kk / ru / en | Own work | Aidana Azamatkyzy | All rights reserved |
-| Profile photo `src/img/aidana.jpg` | Photo taken by Aidana herself | Aidana Azamatkyzy | All rights reserved |
+| Profile photo `src/img/aidana.jpg` | Photo taken by me | Aidana Azamatkyzy | All rights reserved |
 | Initials logo "AA" (CSS) and `favicon.svg` | Own work | Aidana Azamatkyzy | All rights reserved |
 | Menu icon (inline SVG, three lines), squiggle underline (inline SVG in CSS) | Own work | Aidana Azamatkyzy | All rights reserved |
 | Font **Nunito** (variable, woff2: latin, latin-ext, cyrillic, cyrillic-ext) in `src/fonts/` | https://github.com/googlefonts/nunito, files from the `@fontsource-variable/nunito` 5.3.0 npm package | The Nunito Project Authors | SIL Open Font License 1.1 (`src/fonts/OFL-Nunito.txt`) |

@@ -7,8 +7,8 @@ Each exchange is saved in [`ai/`](../ai/) (seven exchanges; 07 is the visual red
 
 Context engineering: the assistant did not start from a vague prompt. It received the course
 brief, the submission guide and the template. Before generating code, requirements
-(`docs/requirements.csv`) and the design (`docs/03_design.md`) were written, and Aidana answered
-questions about her real facts. The reviewer agent got the requirements file, the design file,
+(`docs/requirements.csv`) and the design (`docs/03_design.md`) were written, and I answered
+questions about my real facts. The reviewer agent got the requirements file, the design file,
 the grader's hard rules, the hosting constraints and the test script. These are listed in the prompt in
 [`ai/exchange-06.md`](../ai/exchange-06.md).
 
@@ -49,5 +49,5 @@ Totals: **8 accepted, 3 corrected, 1 rejected.**
 ## Verification after the review
 
 `python3 tests/run_checks.py http://localhost:8765` after the fixes: 20 passed, 3 failed. The 3
-failures were only the placeholders waiting for Aidana's real facts (T-04, T-10, T-17). The
+failures were only the placeholders waiting for my real facts (T-04, T-10, T-17). The
 final results are in [`tests.csv`](tests.csv).

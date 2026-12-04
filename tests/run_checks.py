@@ -291,7 +291,7 @@ def run():
                f"total size {kb:.0f} KB in {perf['files']} files; load event after {perf['load']} ms")
         ctx2.close()
 
-        # T-26: in-page link to a section already on screen gives visible feedback (defect found by Aidana)
+        # T-26: in-page link to a section already on screen gives visible feedback (defect found by me)
         page.goto(BASE + "/?lang=en", wait_until="networkidle")
         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
         page.wait_for_timeout(300)
