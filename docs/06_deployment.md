@@ -48,7 +48,7 @@ part of, so `submission/04_Demo.txt` names the tag.
 
 | Check | Result | Test |
 | --- | --- | --- |
-| Site opens from the free subdomain on a laptop (Chrome, Windows), Kazakh version correct | PASS | T-30 |
+| Site opens from the free subdomain on a laptop (Chrome, Windows); KK, RU and EN correct | PASS | T-30 |
 | Classmate on iPhone 15 (Safari): languages, menu, empty form, project link | PASS | T-31 |
 | Aidana's iPhone (Safari): KK/RU/EN, menu, Smart Campus link | PASS | T-32 |
 | Unknown URL `/abc` shows the site's own 404 page (`.htaccess` `ErrorDocument` works) | PASS | T-33 |

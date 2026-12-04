@@ -58,13 +58,13 @@ the build environment. Other browsers are covered by manual testing.
 | T-27 | Aidana (native kk/ru speaker) | Read all Kazakh and Russian texts in the preview | 5 defects → fixed |
 | T-28 | Aidana | Kazakh heading | 1 defect → fixed |
 | T-29 | Aidana | Footer links | Privacy gave no feedback → fixed; repo link waited for the repository |
-| T-30 | Aidana | Deployed site on laptop (Chrome, Windows), Kazakh | PASS |
+| T-30 | Aidana | Deployed site on laptop (Chrome, Windows), KK, RU and EN | PASS |
 | T-31 | **Classmate A.** | Deployed site on **iPhone 15, Safari**: languages, menu, empty form, project link | PASS, no defects reported |
 | T-32 | Aidana | Deployed site on her iPhone (Safari): KK/RU/EN, menu, Smart Campus link (3 screenshots) | PASS |
 | T-33 | Aidana | Deployed `/abc` shows the site's own 404 page | PASS |
 
-The test with another person (T-31) was short and informal: Classmate A. reported the result to Aidana verbally,
-and no screenshot was taken. It also covers Safari/WebKit, which could not be automated.
+The test with another person (T-31) was short and informal: Classmate A. reported the result to Aidana and
+confirmed it in writing ("все работает", screenshot with her name blurred). It also covers Safari/WebKit, which could not be automated.
 
 ## Defects and corrections
 

@@ -52,7 +52,8 @@ See [LICENSES.md](../LICENSES.md).
 
 No information or photograph about another person is published. Group projects are described
 without classmates' names. The Academic Mobility Portal entry links to a public repository owned by
-a teammate; it is already public and the link adds no new data, but Aidana tells the team before launch. If a name is added later, written
+a teammate; it is already public and the link adds no new data. The teammates have not been told about the link yet;
+if any of them objects, the link will be removed. If a name is added later, written
 permission (for example a chat message) will be saved before publishing.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
