@@ -58,6 +58,24 @@ It replied in Kazakh: «Түзетілді: енді тақырып «Сәлем
 Problem found: the AI copied the English sentence structure ("Hi, I'm Aidana") word for word into Kazakh. That is
 grammatical in Russian but unnatural in Kazakh. This is a bias in generated text towards the English pattern.
 
+## Second follow-up prompt (after the redesign, 2026-12-04 16:47)
+
+Attachments: four screenshots of the Kazakh section titles on the live site.
+
+```text
+"білімім", "жобаларым",  "жетістіктерім мен хоббилерім" деп өзгертші  және белсенділігім деген сөзді алып тастап тек "хоббилерім" дегенді қалдыр
+```
+
+Response: the assistant changed four Kazakh keys in `src/js/i18n.js` (`education.title` «Білімім»,
+`projects.title` «Жобаларым», `activities.title` «Жетістіктерім мен хоббилерім», `activities.hobTitle`
+«Хоббилерім») and left Russian, English and the navigation labels unchanged. It bumped the file version to
+`?v=20261204c` so browsers load the new texts, re-ran the checks (24 passed) and replied in Kazakh:
+«Өзгертілді: «Білімім», «Жобаларым», «Жетістіктерім мен хоббилерім» және «Хоббилерім». Мәзірдегі
+қысқа атаулар («Білімі», «Жобалар», «Белсенділік») өзгеріссіз қалды — оларды да өзгерту керек пе?»
+
+Problem found: the AI titles were impersonal ("Білімі" = "his/her education") on a page written in the
+first person; the owner made them personal. Recorded as manual test T-34.
+
 ## Note on the stage
 
 The reply calls this a debugging exchange. It was later filed as **testing**, because it records Aidana's

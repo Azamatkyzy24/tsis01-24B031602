@@ -152,7 +152,7 @@ window.TEXTS = {
 
   /* ---------- education ---------- */
   "education.title": {
-    kk: "Білімі",
+    kk: "Білімім",
     ru: "Образование",
     en: "Education"
   },
@@ -311,7 +311,7 @@ window.TEXTS = {
 
   /* ---------- activities — achievements and hobbies ---------- */
   "activities.title": {
-    kk: "Жетістіктер мен белсенділік",
+    kk: "Жетістіктерім мен хоббилерім",
     ru: "Достижения и активности",
     en: "Achievements and activities"
   },
@@ -351,7 +351,7 @@ window.TEXTS = {
     en: "Achievements"
   },
   "activities.hobTitle": {
-    kk: "Хоббиім мен белсенділігім",
+    kk: "Хоббилерім",
     ru: "Хобби и активности",
     en: "Hobbies and activities"
   },
@@ -388,7 +388,7 @@ window.TEXTS = {
 
   /* ---------- projects ---------- */
   "projects.title": {
-    kk: "Жобалар",
+    kk: "Жобаларым",
     ru: "Проекты",
     en: "Projects"
   },
