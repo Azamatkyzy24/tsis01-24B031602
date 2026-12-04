@@ -29,7 +29,7 @@ that the text was Kazakh or Russian, not that it was good. I found six problems:
 "cookie", a wrong fact (my Russian level), an unnatural button label, a wrong verb form, a wrong translation
 of "при Посольстве" and a greeting that copied the English sentence pattern. I also found that the footer
 Privacy link seemed to do nothing at the bottom of the page. After each fix, a test was added so it cannot
-come back. Finally, I checked the deployed site in the browser after uploading it.
+come back. Finally, I checked the deployed site on my laptop and phone, and my classmate Akbota tested it on her iPhone in Safari.
 
 ## Remaining limitations
 

@@ -1,26 +1,20 @@
 # Supervision checkpoints
 
-Only checkpoints that really took place are recorded. A checkpoint that did not happen is marked
-"did not take place". Teacher feedback is written down as it was given.
+Only checkpoints that really took place are recorded.
 
-<!-- CHECKPOINTS_PENDING: to be completed with Aidana's real information -->
+**No teacher supervision checkpoint took place for this project before submission.** The five
+checkpoints below were not held in class during the time the work was done (4–6 December 2026),
+so there is no teacher feedback to record and no changes were made because of a checkpoint.
 
-## 01 Requirements
+Instead, the same questions were reviewed in other ways, which are listed for each checkpoint.
 
-Scope: scope, public/private content, stories, criteria and backlog.
+| Checkpoint | Took place? | What replaced it | Where |
+| --- | --- | --- | --- |
+| 01 Requirements: scope, public/private content, stories, criteria, backlog | Did not take place | Self-review; privacy classification; the AI asked nine questions about real facts | 01_requirements.md, 02_content_privacy.md |
+| 02 Design: sitemap, wireframes, UML, architecture, multilingual plan | Did not take place | Design decisions with trade-offs; diagrams in editable source | 03_design.md |
+| 03 Prototype: first version, repository structure, risks | Did not take place | First usable output saved; live preview reviewed by Aidana | docs/evidence/, T-27 … T-29 |
+| 04 Quality: traceability, tests, defects, agentic review | Did not take place | Independent reviewer agent (12 findings); 24 automated checks; traceability table | 05_ai_review.md, 04_testing.md |
+| 05 Launch: public URL, evidence, reflection, demonstration | Did not take place | Deployed-site checks by Aidana and a classmate | 06_deployment.md, T-30 … T-33 |
 
-## 02 Design
-
-Scope: sitemap, wireframes, UML, architecture and multilingual plan.
-
-## 03 Prototype
-
-Scope: first deployed or local version, repository structure and identified risks.
-
-## 04 Quality
-
-Scope: traceability, executed tests, defects, agentic review and corrections.
-
-## 05 Launch
-
-Scope: public URL, final evidence, reflection and short demonstration.
+If a checkpoint or the demonstration happens after submission, Aidana is ready to explain the code, the
+architecture, the AI-assisted decisions, the security choices and the remaining limitations.

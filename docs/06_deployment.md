@@ -41,15 +41,16 @@ recorded in `submission/04_Demo.txt` and in the submission form (`git rev-parse 
 | Uploaded files in `htdocs` (File Manager) | `docs/evidence/manual/deploy_htdocs_files.png` |
 | Live site, Kazakh, desktop | `docs/evidence/manual/m04_hosted_kk_desktop.png` |
 
-<!-- HOSTED_SCREENSHOTS -->
 
 ## Checks on hosted site
 
 | Check | Result | Test |
 | --- | --- | --- |
-| Site opens from the free subdomain, Kazakh version correct | PASS | T-30 |
-
-<!-- HOSTED_CHECKS -->
+| Site opens from the free subdomain on a laptop (Chrome, Windows), Kazakh version correct | PASS | T-30 |
+| Classmate on iPhone 15 (Safari): languages, menu, empty form, project link | PASS | T-31 |
+| Aidana's phone: HTTPS lock, KK/RU/EN, menu | PASS | T-32 |
+| Unknown URL `/abc` shows the site's own 404 page (`.htaccess` `ErrorDocument` works) | PASS | T-33 |
+| "Source code" link opens the public GitHub repository | PASS | T-29 follow-up |
 
 ## Hosting limitations
 
@@ -60,4 +61,5 @@ recorded in `submission/04_Demo.txt` and in the submission form (`git rev-parse 
 - PHP `mail()` is restricted on free hosting, so the contact form opens the visitor's own e-mail app (DD-02).
 - A new free subdomain can take some time before it resolves everywhere.
 - The automated checks could not be run from the AI assistant's environment against the live site, because its
-  network only allows package registries and GitHub. Hosted checks were run from Aidana's laptop.
+  network only allows package registries and GitHub. The deployed site was therefore checked by hand
+  (T-30 … T-33). `tests/run_checks.py` can be run against the live URL from any laptop with Python and Node.

@@ -4,5 +4,5 @@ Test credentials: not required (the site has no login)
 Known limitations:
 - Kazakh and Russian need JavaScript; without JavaScript the page is shown in English and the contact form is hidden (the e-mail link stays).
 - The contact form opens the visitor's own e-mail app; there is no server-side sending or delivery confirmation.
-- Automated checks ran in Chromium only; other browsers were checked by hand (docs/04_testing.md).
+- Automated checks ran in Chromium only; Safari (iPhone) and the deployed site were checked by hand (docs/04_testing.md).
 - HTTPS uses InfinityFree's shared certificate for free subdomains; HSTS is not enabled yet.

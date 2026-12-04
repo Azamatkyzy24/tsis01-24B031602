@@ -76,4 +76,5 @@ a client-side contact form and launch on InfinityFree over HTTPS.
   stored password, so FR-08
   became a client-side form that opens the visitor's own e-mail client. It also stores no data.
 - FR-10 (remember language) moved from iteration 1 to 2 because the switcher had to work first.
-- Changes requested at teacher checkpoints are recorded in [08_checkpoints.md](08_checkpoints.md).
+- No teacher checkpoint took place before submission (see [08_checkpoints.md](08_checkpoints.md)); changes in
+  iteration 2 came from the agentic review, the automated tests and Aidana's own manual review.

@@ -11,8 +11,8 @@ Only tests that were really executed are listed. IDs T-05 and T-06 were never us
 | AC-01 | RU switch, `<html lang="ru">` | T-01, T-03 | PASS |
 | AC-02 | KK switch, Kazakh letters, `lang="kk"` | T-02, T-27, T-28, T-30 | PASS after fixes (T-27, T-28 found 6 translation defects) |
 | AC-03 | Education link shows KBTU, major, school | T-04 | PASS (failed first: placeholder) |
-| AC-04 | 375 px: no horizontal scroll, menu + language buttons visible | T-21 | PASS |
-| AC-05 | 375 px: menu → Projects, menu closes | T-22 | PASS |
+| AC-04 | 375 px: no horizontal scroll, menu + language buttons visible | T-21, T-31 | PASS |
+| AC-05 | 375 px: menu → Projects, menu closes | T-22, T-32 | PASS |
 | AC-06 | Project links open HTTPS pages in a new tab | T-07 | PASS |
 | AC-07 | Empty/invalid form → translated message, nothing sent | T-08, T-09 | PASS |
 | AC-08 | Valid form opens e-mail app with subject and message | T-10 | PASS (failed first: placeholder) |
@@ -20,6 +20,8 @@ Only tests that were really executed are listed. IDs T-05 and T-06 were never us
 | AC-10 | Chosen language remembered after reload | T-12 | PASS |
 | AC-11 | Keyboard: skip link first, visible focus | T-13 | PASS |
 | AC-12 | Every image has alt text / accessible name | T-14, T-15 | PASS (T-15 failed once after review R-07) |
+
+Deployed-site tests: T-30 … T-33 (laptop, two phones, 404).
 
 Extra tests without an AC: grader markers (T-16), translation completeness (T-17, T-25),
 security scan (T-18), links and 404 (T-19), performance (T-20), console errors (T-23),
@@ -57,8 +59,12 @@ the build environment. Other browsers are covered by manual testing.
 | T-28 | Aidana | Kazakh heading | 1 defect → fixed |
 | T-29 | Aidana | Footer links | Privacy gave no feedback → fixed; repo link waited for the repository |
 | T-30 | Aidana | Deployed site on laptop (Chrome, Windows), Kazakh | PASS |
+| T-31 | **Akbota (classmate)** | Deployed site on **iPhone 15, Safari**: languages, menu, empty form, project link | PASS, no defects reported |
+| T-32 | Aidana | Deployed site on her phone: HTTPS, KK/RU/EN, menu | PASS |
+| T-33 | Aidana | Deployed `/abc` shows the site's own 404 page | PASS |
 
-<!-- MANUAL_OTHER_PERSON -->
+The test with another person (T-31) was short and informal: Akbota reported the result to Aidana verbally,
+and no screenshot was taken. It also covers Safari/WebKit, which could not be automated.
 
 ## Defects and corrections
 
